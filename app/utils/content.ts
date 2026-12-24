@@ -1,0 +1,93 @@
+import type { FaqGroup } from '~/types/ui'
+
+/** SSS içeriği (özgün metin; SSG ile derleme sırasında sayfaya gömülür) */
+export const faqGroups: FaqGroup[] = [
+  {
+    id: 'zemin-bakimi',
+    label: 'Zemin bakımı',
+    title: 'Zemin Bakımı ile ilgili sorular',
+    items: [
+      { q: 'Dysnklon kablosuz süpürgemin bataryasını nasıl çıkarabilirim?', a: 'Tak-çıkar bataryalı modellerde bataryanın kilit düğmesine basıp bataryayı aşağı doğru kaydırmanız yeterlidir. Sabit bataryalı modellerde değişimi yetkili servis yapar.' },
+      { q: 'Dysnklon yedek bataryalarını nereden satın alabilirim?', a: 'Yedek bataryalar, Aksesuar bölümündeki süpürge aksesuarları sayfasından sipariş edilebilir.' },
+      { q: 'Dysnklon kablosuz süpürgem için hangi bataryayı kullanmam gerektiğini nasıl öğrenebilirim?', a: 'Makinenizin ürün kodu gövdedeki etikette yazar. Bu kodu batarya ürün sayfasındaki uyumluluk bilgisiyle karşılaştırın; emin olamazsanız iletişim formundan bize yazın.' },
+      { q: 'Dysnklon bataryalarının fiyatı nedir?', a: 'Yedek batarya 5.999,00 ₺’den satışa sunulur. Güncel fiyatı ürün sayfasında görebilirsiniz.' },
+      { q: 'Dysnklon bataryaları her makine için aynı mıdır?', a: 'Hayır. Bataryalar seriye göre farklılık gösterir; satın almadan önce uyumluluk bilgisini kontrol edin.' },
+      { q: 'Dysnklon kablosuz süpürgemin filtresini nasıl temizlerim?', a: 'Filtreyi çıkarın, deterjan kullanmadan soğuk suyla yıkayın ve takmadan önce en az 24 saat kurumasını bekleyin.' },
+      { q: 'Dysnklon kablosuz süpürgelerde HEPA filtre var mıdır?', a: 'Gelişmiş HEPA filtrasyonu bazı modellerde bulunur. Kablosuz süpürge sayfasında "HEPA filtrasyonu" filtresiyle bu modelleri listeleyebilirsiniz.' },
+    ],
+  },
+  {
+    id: 'sac-bakimi',
+    label: 'Saç bakımı',
+    title: 'Saç bakımı ile ilgili sorular',
+    items: [
+      { q: 'Dysnklon Aeris Wrap başlıklarını nasıl temizlerim?', a: 'Makineyi fişten çekip soğuttuktan sonra başlığı ayırın; saç tellerini alın ve nemli bir bezle silin.' },
+      { q: 'Dysnklon Aeris Wrap başlıklarını nasıl kullanırım?', a: 'Saçınız nemliyken başlığı takın, ısı ve hava hızını seçin ve saçı küçük tutamlar halinde şekillendirin. Stili sabitlemek için soğuk hava verin.' },
+      { q: 'Yeni Dysnklon başlıklar, eski Aeris Wrap saç şekillendirme ve kurutma seti ile uyumlu mudur?', a: 'Uyumluluk seriye göre değişir. Başlığın ürün sayfasındaki uyumluluk bilgisini kontrol edin.' },
+      { q: 'Dysnklon Aeris Wrap kurutma + elektriklenmeyi önleyen Flyaway düzleştirici başlığı nasıl kullanırım?', a: 'Önce kurutma konumunda saçın nemini alın. Ardından başlığı Flyaway konumuna çevirip kökten uca doğru yavaşça kaydırın.' },
+      { q: 'Dysnklon Aeris Wrap saç şekillendirme ve kurutma seti, saklama kutusuyla birlikte mi geliyor?', a: 'Kutu içeriği sete göre değişir. Ürün sayfasındaki "Kutu içeriği" bölümünde görebilirsiniz; saklama kutusu ayrıca da satılır.' },
+      { q: 'Dysnklon Aeris Sonic saç kurutma makinesi, saklama kutusuyla birlikte mi geliyor?', a: 'Kutu içeriği modele göre değişir. Ürün sayfasındaki "Kutu içeriği" bölümünü kontrol edin.' },
+      { q: 'Dysnklon saç kurutma makinesi standını nasıl kullanırım?', a: 'Standı düz ve kuru bir zemine yerleştirin, soğumuş makineyi yuvasına oturtun ve başlıkları standdaki yerlerine koyun.' },
+      { q: 'Dysnklon Aeris Wrap/Aeris Sonic/Sleek Air makinemi nerede saklamalıyım?', a: 'Makine soğuduktan sonra kuru bir yerde, kablosunu sıkmadan saklama kutusunda veya standında tutun.' },
+      { q: 'Dysnklon Aeris Sonic/Aeris Wrap filtresini nasıl temizlerim?', a: 'Fişi çekin, filtre kapağını çıkarın ve yumuşak bir fırça veya nemli bezle temizleyin. Kapağı tamamen kuruduktan sonra takın.' },
+      { q: 'Dysnklon Aeris Sonic/Aeris Wrap filtresini ne zaman temizlemeliyim?', a: 'Ayda en az bir kez, ayrıca makine filtre uyarısı verdiğinde temizleyin.' },
+    ],
+  },
+  {
+    id: 'hava-temizleyici',
+    label: 'Hava temizleyici',
+    title: 'Hava temizleyici ile ilgili sorular',
+    items: [
+      { q: 'Dysnklon hava temizleyicimin filtresini nasıl değiştiririm?', a: 'Makineyi kapatıp fişten çekin, dış kapakları açın, eski filtreyi çıkarın ve yenisini ambalajından çıkarıp yerine oturtun.' },
+      { q: 'Dysnklon Hot+Cool hava temizleyicimin filtresini nasıl değiştirebilirim?', a: 'Makine soğuduktan sonra fişini çekin, filtre kapaklarını açıp filtreyi yenileyin ve kapakları yerine oturana kadar kapatın.' },
+      { q: 'Dysnklon hava temizleyicim, filtreyi ne zaman değiştireceğini nasıl anlıyor?', a: 'Makine çalışma süresine ve ortam hava kalitesine göre kalan filtre ömrünü hesaplar; süre azaldığında ekranda uyarır.' },
+      { q: 'Dysnklon karbon filtremin değiştirilmesi gerektiğini nasıl anlarım?', a: 'Ekrandaki veya uygulamadaki filtre uyarısını takip edin. Kokuların daha uzun süre kalması da değişim zamanının geldiğini gösterebilir.' },
+      { q: 'Dysnklon Hot+Cool makinemin sıcak ve soğuk modlarını uzaktan kumanda olmadan nasıl ayarlayabilirim?', a: 'Uygulama bağlantısı olan modellerde modu uygulamadan seçebilirsiniz. Diğer modellerde kullanım kılavuzundaki gövde kontrollerine bakın veya yedek kumanda sipariş edin.' },
+    ],
+  },
+  {
+    id: 'siparisler',
+    label: 'Siparişler',
+    title: 'Siparişler ile ilgili sorular',
+    items: [
+      { q: 'Eğer birden fazla cihaz alırsam indirim uyguluyor musunuz?', a: 'Seçili ürün çiftlerinde "Birlikte al" paket fiyatı uygulanır. Güncel paketler kampanyalar sayfasındadır.' },
+      { q: 'Ürünümün garanti süresi bitti, yeni ürün almak istiyorum, indirim uyguluyor musunuz?', a: 'Garantisi biten cihazlar için ayrı bir indirim yoktur. Geçerli kupon ve kampanyalardan yararlanabilirsiniz.' },
+      { q: 'Ürünü almadan önce denemek istiyorum. Deneme ürün gönderiyor musunuz?', a: 'Deneme ürünü gönderilmez. Satın aldığınız ürünü 14 gün içinde iade edebilirsiniz.' },
+      { q: 'İnternet sayfasından satın aldığım cihazı/cihazları kaç gün içerisinde teslim alabilirim?', a: 'Siparişler 1–3 iş günü içinde kargoya verilir. Seçili merkez ilçelerde ertesi iş günü teslimat seçeneği vardır.' },
+      { q: 'Faturam ulaşmadı, faturamı gönderebilir misiniz? Faturamı çöpe attım yeniden fatura gönderebilir misiniz?', a: 'İletişim formundan sipariş numaranızla talep oluşturun; faturanızın kopyası e-posta adresinize gönderilir.' },
+      { q: 'İnternet sitesinden yapılan alışverişlerde kredi kartıma özel ne gibi taksit fırsatları bulunmaktadır?', a: 'Anlaşmalı kredi kartlarında vade farksız 9 taksit seçeneği sunulur.' },
+      { q: 'Siparişim ne zaman teslim edilecek?', a: 'Siparişinizin durumunu "Sipariş takibi" sayfasından veya hesabınızdaki siparişlerinizden izleyebilirsiniz.' },
+    ],
+  },
+  {
+    id: 'iadeler',
+    label: 'İadeler',
+    title: 'İadeler ile ilgili sorular',
+    items: [
+      { q: 'Cihazımın kutusunu açtığım halde iade etme şansım var mı?', a: 'Evet. Teslimattan itibaren 14 gün içinde tüm parçaları ve orijinal ambalajıyla iade edebilirsiniz. Ağız bakımı başlıkları ve açılmış bakım ürünleri iade edilemez.' },
+      { q: 'Cihazımı iade etmek yerine başka bir cihaz ile değiştirebiliyor muyum?', a: 'Evet, 14 günlük süre içinde değişim talep edebilirsiniz. Fiyat farkı varsa ayrıca hesaplanır.' },
+      { q: 'Ben ürünümü aldıktan sonra yeni modeli çıkmış. Bunu değiştirebilir miyim?', a: 'Teslimattan itibaren 14 gün geçmediyse iade veya değişim yapabilirsiniz. Bu süreden sonra model değişimi yapılmaz.' },
+      { q: 'İade etmek istediğim cihazın geri ödemesini kaç gün içerisinde alabiliyorum?', a: 'Ürün depomuza ulaşıp kontrol edildikten sonra ödemeniz 3–10 iş günü içinde aynı ödeme yöntemine yapılır.' },
+      { q: 'Makinemi nasıl iade edebilirim?', a: 'İletişim formundan sipariş numaranızla iade talebi oluşturun ve ürünü orijinal ambalajıyla size bildirilen şekilde kargoya verin.' },
+    ],
+  },
+  {
+    id: 'servis',
+    label: 'Servis',
+    title: 'Servis ile ilgili sorular',
+    items: [
+      { q: 'Cihazım çalışmıyor ne yapabilirim?', a: 'Önce kullanım kılavuzundaki sorun giderme adımlarını uygulayın. Sorun sürerse iletişim formundan servis talebi oluşturun.' },
+      { q: 'Arızalı ürün gönderiminde kargo ücreti ödemeli miyim?', a: 'Garanti kapsamındaki servis gönderileri için kargo ücreti ödemezsiniz.' },
+      { q: 'İnternette aradığımda Dysnklon servisi olarak pek çok farklı firma çıkmaktadır, hangisi sizin servisiniz nasıl bilebilirim?', a: 'Yalnızca bu sitedeki iletişim kanallarından yönlendirilen servisi kullanın. Emin değilseniz cihazı göndermeden önce bize danışın.' },
+      { q: 'Cihazımın garantisini uzatma şansım var mı?', a: 'Şu anda garanti uzatma paketi sunulmamaktadır. Standart garanti süresi 2 yıldır.' },
+      { q: 'Kullanıcı hataları garanti kapsamına girmekte midir?', a: 'Hayır. Kaza sonucu hasar, uygun olmayan kullanım ve yetkisiz onarım garanti kapsamı dışındadır.' },
+      { q: 'Tüm cihazların garanti süresi aynı mıdır?', a: 'Tüm makineler 2 yıl garantilidir. Filtre ve fırça gibi sarf parçaları kapsam dışıdır.' },
+      { q: 'Cihazımın garanti süresi bittikten sonra ne yapmalıyım?', a: 'İletişim formundan ücretli servis talebi oluşturabilirsiniz; onarım öncesinde ücret bilgisi verilir.' },
+      { q: 'Amerikadan satın aldığım cihazı Türkiyede kullanabiliyor muyum?', a: 'Amerika sürümleri genellikle 120 V için üretilir ve Türkiye’deki 230 V şebekede kullanılmamalıdır. Cihaz etiketindeki voltajı kontrol edin.' },
+      { q: 'Cihazımın garanti süresini başlatmak için ne yapmam gerekiyor?', a: 'Ek bir işlem gerekmez. Garanti, satın alma veya daha geçse teslimat tarihinde başlar; faturanızı saklayın.' },
+      { q: 'Cihazıma ait parçaları nereden satın alabilirim?', a: 'Aksesuar bölümünden süpürge ve saç aksesuarlarını, filtreler sayfasından yedek filtre ve kumandaları alabilirsiniz.' },
+      { q: 'Başka bir modele ait parçaları kendi cihazımda kullabilir miyim?', a: 'Yalnızca uyumluluk listesinde cihazınız yer alıyorsa kullanın. Uyumsuz parça cihaza zarar verebilir.' },
+      { q: 'Kırılan parçaları size göndermem gerekiyor mu?', a: 'Garanti değerlendirmesi için parçayı veya fotoğrafını istememiz gerekebilir. Göndermeden önce talep oluşturun.' },
+    ],
+  },
+]

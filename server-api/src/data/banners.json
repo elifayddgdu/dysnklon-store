@@ -1,0 +1,134 @@
+[
+  {
+    "id": "bn-hero-1",
+    "placement": "home-hero",
+    "title": "Hep istenilen o teknoloji.",
+    "titleEmphasis": "Yıl sonu fırsatları",
+    "bullets": [
+      "Vade farksız 9 taksit fırsatı",
+      "Alışveriş kredisi ile 36 aya varan vade seçeneği"
+    ],
+    "ctaLabel": "Satın al",
+    "ctaHref": "/campaigns",
+    "image": {
+      "src": "/images/banners/hero-yil-sonu.svg",
+      "alt": "Siyah zemin üzerinde üç makinenin yakın plan detayı",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "theme": "dark",
+    "order": 1
+  },
+  {
+    "id": "bn-hero-2",
+    "placement": "home-hero",
+    "title": "Siklon gücü, kablosuz özgürlük.",
+    "titleEmphasis": "Yeni Cyclon X9",
+    "bullets": [
+      "70 dakikaya kadar çalışma",
+      "Kupon ile sepette ek indirim"
+    ],
+    "ctaLabel": "Keşfet",
+    "ctaHref": "/product/vx-001",
+    "image": {
+      "src": "/images/banners/hero-supurge.svg",
+      "alt": "Siklon halkalarının yakın planı",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "theme": "dark",
+    "order": 2
+  },
+  {
+    "id": "bn-hero-3",
+    "placement": "home-hero",
+    "title": "Hava akımıyla şekillendirme.",
+    "titleEmphasis": "Aeris saç bakımı",
+    "bullets": [
+      "Aşırı ısı olmadan",
+      "Hediye seyahat çantası"
+    ],
+    "ctaLabel": "İncele",
+    "ctaHref": "/category/sac-bakimi",
+    "image": {
+      "src": "/images/banners/hero-sac.svg",
+      "alt": "Saç kurutma makinesi motorunun yakın planı",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "theme": "dark",
+    "order": 3
+  },
+  {
+    "id": "bn-feat-1",
+    "placement": "home-featured",
+    "title": "Yeni Sleek Air",
+    "body": "Aynı anda kurutun ve düzleştirin.",
+    "ctaLabel": "Satın al",
+    "ctaHref": "/product/vx-052",
+    "image": {
+      "src": "/images/banners/one-cikan-sleek-air.svg",
+      "alt": "DYSNKLON Sleek Air hava ile saç düzleştirici (Mürdüm/Bakır) – pastel zemin",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "theme": "light",
+    "order": 1
+  },
+  {
+    "id": "bn-feat-2",
+    "placement": "home-featured",
+    "title": "Hep istenilen o hediye.",
+    "body": "Akıllı tasarımı güçlü performansla birleştiren hediye koleksiyonunu keşfedin.",
+    "ctaLabel": "Satın al",
+    "ctaHref": "/brand/hediye-koleksiyonu",
+    "image": {
+      "src": "/images/banners/one-cikan-hediye.svg",
+      "alt": "Hediye koleksiyonundan makineler",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "theme": "light",
+    "order": 2
+  },
+  {
+    "id": "bn-disc-1",
+    "placement": "home-discover",
+    "title": "Cyclon X9 Absolute",
+    "body": "Serinin en güçlü ve en akıllı kablosuz süpürgesi.",
+    "ctaLabel": "Satın al",
+    "ctaHref": "/product/vx-001",
+    "image": {
+      "src": "/images/catalog/stick-siyah-bakir-2.svg",
+      "alt": "DYSNKLON Cyclon X9 Absolute kablosuz süpürge (Mat siyah/Bakır) – koyu zemin",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "theme": "light",
+    "order": 1
+  },
+  {
+    "id": "bn-disc-2",
+    "placement": "home-discover",
+    "title": "Orbit 360 Ai",
+    "body": "Güçlü ve akıllı robot süpürge.",
+    "ctaLabel": "Satın al",
+    "ctaHref": "/product/vx-020",
+    "image": {
+      "src": "/images/catalog/robot-siyah-nikel-2.svg",
+      "alt": "DYSNKLON Orbit 360 Ai ıslak ve kuru robot süpürge (Siyah/Nikel) – koyu zemin",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "theme": "light",
+    "order": 2
+  },
+  {
+    "id": "bn-disc-3",
+    "placement": "home-discover",
+    "title": "Aeris Wrap i.d",
+    "body": "Tek tuşla mükemmel bukleler.",
+    "ctaLabel": "Satın al",
+    "ctaHref": "/product/vx-046",
+    "image": {
+      "src": "/images/catalog/styler-mor-bakir-2.svg",
+      "alt": "DYSNKLON Aeris Wrap i.d saç şekillendirme ve kurutma seti (Mürdüm/Bakır) – koyu zemin",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "theme": "light",
+    "order": 3
+  }
+]

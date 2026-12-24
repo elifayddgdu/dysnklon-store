@@ -1,0 +1,2775 @@
+[
+  {
+    "id": "cat-supurge",
+    "name": "Süpürge & ıslak zemin temizleyici",
+    "slug": "supurge",
+    "description": "Kablosuz, robot, kablolu süpürgeler ve ıslak zemin temizleyiciler.",
+    "image": {
+      "src": "/images/catalog/stick-siyah-bakir-1.svg",
+      "alt": "DYSNKLON Cyclon X9 Absolute kablosuz süpürge (Mat siyah/Bakır)",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "heroImage": {
+      "src": "/images/banners/hero-supurge.svg",
+      "alt": "Süpürge & ıslak zemin temizleyici – yakın plan makine detayı",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "parentSlug": null,
+    "order": 1,
+    "filterGroups": []
+  },
+  {
+    "id": "cat-sac-bakimi",
+    "name": "Saç bakımı",
+    "slug": "sac-bakimi",
+    "description": "Saç kurutma, şekillendirme ve düzleştirme teknolojileri.",
+    "image": {
+      "src": "/images/catalog/dryer-mor-bakir-1.svg",
+      "alt": "DYSNKLON Aeris Sonic Neural saç kurutma makinesi (Mürdüm/Bakır)",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "heroImage": {
+      "src": "/images/banners/hero-sac.svg",
+      "alt": "Saç bakımı – yakın plan makine detayı",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "parentSlug": null,
+    "order": 2,
+    "filterGroups": []
+  },
+  {
+    "id": "cat-agiz-bakimi",
+    "name": "Ağız bakımı",
+    "slug": "agiz-bakimi",
+    "description": "Su jeti teknolojisiyle ağız bakımı.",
+    "image": {
+      "src": "/images/catalog/oral-beyaz-gumus-1.svg",
+      "alt": "DYSNKLON Dentra Jet Pro kablosuz ağız duşu (Beyaz/Gümüş)",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "heroImage": {
+      "src": "/images/banners/hero-agiz.svg",
+      "alt": "Ağız bakımı – yakın plan makine detayı",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "parentSlug": null,
+    "order": 3,
+    "filterGroups": []
+  },
+  {
+    "id": "cat-hava-kalitesi",
+    "name": "Hava temizleyici & fan",
+    "slug": "hava-kalitesi",
+    "description": "Hava temizleyiciler, ısıtıcılar, nemlendiriciler ve fanlar.",
+    "image": {
+      "src": "/images/catalog/purifier-lacivert-kobalt-1.svg",
+      "alt": "DYSNKLON Purea Big Quiet hava temizleyici (Lacivert/Kobalt)",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "heroImage": {
+      "src": "/images/banners/hero-hava.svg",
+      "alt": "Hava temizleyici & fan – yakın plan makine detayı",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "parentSlug": null,
+    "order": 4,
+    "filterGroups": []
+  },
+  {
+    "id": "cat-aydinlatma",
+    "name": "Aydınlatma",
+    "slug": "aydinlatma",
+    "description": "Gün ışığını takip eden akıllı lambalar.",
+    "image": {
+      "src": "/images/catalog/desklamp-siyah-nikel-1.svg",
+      "alt": "DYSNKLON Lumen Desk akıllı masa lambası (Siyah/Nikel)",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "heroImage": {
+      "src": "/images/banners/hero-aydinlatma.svg",
+      "alt": "Aydınlatma – yakın plan makine detayı",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "parentSlug": null,
+    "order": 5,
+    "filterGroups": []
+  },
+  {
+    "id": "cat-aksesuar",
+    "name": "Aksesuarlar",
+    "slug": "aksesuar",
+    "description": "Başlıklar, filtreler, bataryalar ve çantalar.",
+    "image": {
+      "src": "/images/catalog/tool-siyah-nikel-1.svg",
+      "alt": "DYSNKLON Cyclon Işıklı Başlık ışıklı temizleme başlığı (Siyah/Nikel)",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "heroImage": {
+      "src": "/images/banners/hero-supurge.svg",
+      "alt": "Aksesuarlar – yakın plan makine detayı",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "parentSlug": null,
+    "order": 6,
+    "filterGroups": []
+  },
+  {
+    "id": "cat-kablosuz-supurge",
+    "name": "Kablosuz süpürge",
+    "slug": "kablosuz-supurge",
+    "description": "Güçlü emiş, uzun çalışma süresi ve akıllı sensörlerle kablosuz özgürlük.",
+    "image": {
+      "src": "/images/catalog/stick-siyah-bakir-1.svg",
+      "alt": "Kablosuz süpürge",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "heroImage": {
+      "src": "/images/banners/hero-supurge.svg",
+      "alt": "Kablosuz süpürge – yakın plan",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "parentSlug": "supurge",
+    "order": 1,
+    "filterGroups": [
+      {
+        "key": "tip",
+        "label": "Tip",
+        "options": [
+          {
+            "value": "tip:kablosuz",
+            "label": "Kablosuz süpürge"
+          },
+          {
+            "value": "tip:el",
+            "label": "El süpürgesi"
+          },
+          {
+            "value": "tip:islak-kuru",
+            "label": "Islak kuru kablosuz süpürge"
+          }
+        ]
+      },
+      {
+        "key": "kullanim",
+        "label": "Kullanım şekli",
+        "options": [
+          {
+            "value": "kullanim:filtre",
+            "label": "Gelişmiş filtreleme"
+          },
+          {
+            "value": "kullanim:alerjen",
+            "label": "Alerjenleri yakalama"
+          },
+          {
+            "value": "kullanim:kolaylik",
+            "label": "Kullanım kolaylığı"
+          },
+          {
+            "value": "kullanim:sert-zemin",
+            "label": "Sert zeminler"
+          },
+          {
+            "value": "kullanim:acik-mutfak",
+            "label": "Açık mutfak"
+          },
+          {
+            "value": "kullanim:evcil",
+            "label": "Evcil hayvanlı evler için"
+          },
+          {
+            "value": "kullanim:derin",
+            "label": "Derinlemesine temizlik"
+          },
+          {
+            "value": "kullanim:islak",
+            "label": "Islak temizlik"
+          },
+          {
+            "value": "kullanim:hizli",
+            "label": "Hızlı ve pratik temizlik"
+          }
+        ]
+      },
+      {
+        "key": "sure",
+        "label": "Çalışma süresi",
+        "options": [
+          {
+            "value": "sure:30",
+            "label": "30 dakika"
+          },
+          {
+            "value": "sure:50",
+            "label": "50 dakika"
+          },
+          {
+            "value": "sure:60",
+            "label": "60 dakika"
+          },
+          {
+            "value": "sure:70",
+            "label": "70 dakika"
+          },
+          {
+            "value": "sure:uzun",
+            "label": "70 dakikadan fazla"
+          }
+        ]
+      },
+      {
+        "key": "hazne",
+        "label": "Hazne hacmi",
+        "options": [
+          {
+            "value": "hazne:03",
+            "label": "0.3 L'ye kadar (küçük temizlik işleri)"
+          },
+          {
+            "value": "hazne:05",
+            "label": "0.3-0.5 L (günlük temizlik)"
+          },
+          {
+            "value": "hazne:12",
+            "label": "0.5-1.2 L (daha uzun süreli temizlik)"
+          },
+          {
+            "value": "hazne:16",
+            "label": "1.6 L + (maksimum kapasite)"
+          }
+        ]
+      },
+      {
+        "key": "agirlik",
+        "label": "Ağırlık",
+        "options": [
+          {
+            "value": "agirlik:2",
+            "label": "2 kg'a kadar"
+          },
+          {
+            "value": "agirlik:3",
+            "label": "2.1 kg - 3 kg"
+          },
+          {
+            "value": "agirlik:4",
+            "label": "3.1 kg - 4 kg"
+          },
+          {
+            "value": "agirlik:5",
+            "label": "5.1 kg+"
+          }
+        ]
+      },
+      {
+        "key": "teknoloji",
+        "label": "Teknoloji",
+        "options": [
+          {
+            "value": "teknoloji:akilli-baslik",
+            "label": "Akıllı başlıklar"
+          },
+          {
+            "value": "teknoloji:geri-sayim",
+            "label": "Çalışma süresi geri sayımı"
+          },
+          {
+            "value": "teknoloji:hepa",
+            "label": "HEPA filtrasyonu"
+          },
+          {
+            "value": "teknoloji:isik",
+            "label": "Işıklı temizleme başlığı"
+          },
+          {
+            "value": "teknoloji:kablosuz",
+            "label": "Kablosuz"
+          },
+          {
+            "value": "teknoloji:lcd",
+            "label": "LCD ekran"
+          },
+          {
+            "value": "teknoloji:batarya",
+            "label": "Tak-çıkar batarya"
+          },
+          {
+            "value": "teknoloji:temizlik-turu",
+            "label": "Temizlik türü algılama"
+          },
+          {
+            "value": "teknoloji:toz-algilama",
+            "label": "Toz algılama"
+          },
+          {
+            "value": "teknoloji:uygulama",
+            "label": "Uygulama bağlantısı"
+          },
+          {
+            "value": "teknoloji:zemin-algilama",
+            "label": "Zemin tipi algılama"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-islak-kuru-supurge",
+    "name": "Islak kuru kablosuz süpürge",
+    "slug": "islak-kuru-supurge",
+    "description": "Halıları süpürür, sert zeminleri ıslak temizler: tek makinede iki iş.",
+    "image": {
+      "src": "/images/catalog/stick-siyah-bakir-1.svg",
+      "alt": "Islak kuru kablosuz süpürge",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "heroImage": {
+      "src": "/images/banners/hero-supurge.svg",
+      "alt": "Islak kuru kablosuz süpürge – yakın plan",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "parentSlug": "supurge",
+    "order": 2,
+    "filterGroups": [
+      {
+        "key": "kullanim",
+        "label": "Kullanım şekli",
+        "options": [
+          {
+            "value": "kullanim:filtre",
+            "label": "Gelişmiş filtreleme"
+          },
+          {
+            "value": "kullanim:alerjen",
+            "label": "Alerjenleri yakalama"
+          },
+          {
+            "value": "kullanim:kolaylik",
+            "label": "Kullanım kolaylığı"
+          },
+          {
+            "value": "kullanim:sert-zemin",
+            "label": "Sert zeminler"
+          },
+          {
+            "value": "kullanim:acik-mutfak",
+            "label": "Açık mutfak"
+          },
+          {
+            "value": "kullanim:evcil",
+            "label": "Evcil hayvanlı evler için"
+          },
+          {
+            "value": "kullanim:derin",
+            "label": "Derinlemesine temizlik"
+          },
+          {
+            "value": "kullanim:islak",
+            "label": "Islak temizlik"
+          },
+          {
+            "value": "kullanim:hizli",
+            "label": "Hızlı ve pratik temizlik"
+          }
+        ]
+      },
+      {
+        "key": "sure",
+        "label": "Çalışma süresi",
+        "options": [
+          {
+            "value": "sure:30",
+            "label": "30 dakika"
+          },
+          {
+            "value": "sure:50",
+            "label": "50 dakika"
+          },
+          {
+            "value": "sure:60",
+            "label": "60 dakika"
+          },
+          {
+            "value": "sure:70",
+            "label": "70 dakika"
+          },
+          {
+            "value": "sure:uzun",
+            "label": "70 dakikadan fazla"
+          }
+        ]
+      },
+      {
+        "key": "hazne",
+        "label": "Hazne hacmi",
+        "options": [
+          {
+            "value": "hazne:03",
+            "label": "0.3 L'ye kadar (küçük temizlik işleri)"
+          },
+          {
+            "value": "hazne:05",
+            "label": "0.3-0.5 L (günlük temizlik)"
+          },
+          {
+            "value": "hazne:12",
+            "label": "0.5-1.2 L (daha uzun süreli temizlik)"
+          },
+          {
+            "value": "hazne:16",
+            "label": "1.6 L + (maksimum kapasite)"
+          }
+        ]
+      },
+      {
+        "key": "agirlik",
+        "label": "Ağırlık",
+        "options": [
+          {
+            "value": "agirlik:2",
+            "label": "2 kg'a kadar"
+          },
+          {
+            "value": "agirlik:3",
+            "label": "2.1 kg - 3 kg"
+          },
+          {
+            "value": "agirlik:4",
+            "label": "3.1 kg - 4 kg"
+          },
+          {
+            "value": "agirlik:5",
+            "label": "5.1 kg+"
+          }
+        ]
+      },
+      {
+        "key": "teknoloji",
+        "label": "Teknoloji",
+        "options": [
+          {
+            "value": "teknoloji:akilli-baslik",
+            "label": "Akıllı başlıklar"
+          },
+          {
+            "value": "teknoloji:geri-sayim",
+            "label": "Çalışma süresi geri sayımı"
+          },
+          {
+            "value": "teknoloji:hepa",
+            "label": "HEPA filtrasyonu"
+          },
+          {
+            "value": "teknoloji:isik",
+            "label": "Işıklı temizleme başlığı"
+          },
+          {
+            "value": "teknoloji:kablosuz",
+            "label": "Kablosuz"
+          },
+          {
+            "value": "teknoloji:lcd",
+            "label": "LCD ekran"
+          },
+          {
+            "value": "teknoloji:batarya",
+            "label": "Tak-çıkar batarya"
+          },
+          {
+            "value": "teknoloji:temizlik-turu",
+            "label": "Temizlik türü algılama"
+          },
+          {
+            "value": "teknoloji:toz-algilama",
+            "label": "Toz algılama"
+          },
+          {
+            "value": "teknoloji:uygulama",
+            "label": "Uygulama bağlantısı"
+          },
+          {
+            "value": "teknoloji:zemin-algilama",
+            "label": "Zemin tipi algılama"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-robot-supurge",
+    "name": "Robot süpürge",
+    "slug": "robot-supurge",
+    "description": "Evinizi haritalandırır, engelleri tanır ve siz yokken temizler.",
+    "image": {
+      "src": "/images/catalog/robot-siyah-nikel-1.svg",
+      "alt": "Robot süpürge",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "heroImage": {
+      "src": "/images/banners/hero-supurge.svg",
+      "alt": "Robot süpürge – yakın plan",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "parentSlug": "supurge",
+    "order": 3,
+    "filterGroups": [
+      {
+        "key": "kullanim",
+        "label": "Kullanım şekli",
+        "options": [
+          {
+            "value": "kullanim:alerjen",
+            "label": "Alerjenleri yakalama"
+          },
+          {
+            "value": "kullanim:sert-zemin",
+            "label": "Sert zeminler"
+          },
+          {
+            "value": "kullanim:acik-mutfak",
+            "label": "Açık mutfak"
+          },
+          {
+            "value": "kullanim:evcil",
+            "label": "Evcil hayvanlı evler için"
+          },
+          {
+            "value": "kullanim:derin",
+            "label": "Derinlemesine temizlik"
+          },
+          {
+            "value": "kullanim:islak",
+            "label": "Islak temizlik"
+          }
+        ]
+      },
+      {
+        "key": "sure",
+        "label": "Çalışma süresi",
+        "options": [
+          {
+            "value": "sure:uzun",
+            "label": "70 dakikadan fazla"
+          }
+        ]
+      },
+      {
+        "key": "hazne",
+        "label": "Hazne hacmi",
+        "options": [
+          {
+            "value": "hazne:16",
+            "label": "1.6 L + (maksimum kapasite)"
+          }
+        ]
+      },
+      {
+        "key": "agirlik",
+        "label": "Ağırlık",
+        "options": [
+          {
+            "value": "agirlik:4",
+            "label": "3.1 kg - 4 kg"
+          },
+          {
+            "value": "agirlik:5",
+            "label": "5.1 kg+"
+          }
+        ]
+      },
+      {
+        "key": "teknoloji",
+        "label": "Teknoloji",
+        "options": [
+          {
+            "value": "teknoloji:temizlik-turu",
+            "label": "Temizlik türü algılama"
+          },
+          {
+            "value": "teknoloji:toz-algilama",
+            "label": "Toz algılama"
+          },
+          {
+            "value": "teknoloji:uygulama",
+            "label": "Uygulama bağlantısı"
+          },
+          {
+            "value": "teknoloji:zemin-algilama",
+            "label": "Zemin tipi algılama"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-islak-zemin-temizleyici",
+    "name": "Islak zemin temizleyici",
+    "slug": "islak-zemin-temizleyici",
+    "description": "Dökülen sıvıları ve kurumuş lekeleri tek geçişte temizler.",
+    "image": {
+      "src": "/images/catalog/wetcleaner-lacivert-kobalt-1.svg",
+      "alt": "Islak zemin temizleyici",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "heroImage": {
+      "src": "/images/banners/hero-supurge.svg",
+      "alt": "Islak zemin temizleyici – yakın plan",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "parentSlug": "supurge",
+    "order": 4,
+    "filterGroups": [
+      {
+        "key": "kullanim",
+        "label": "Kullanım şekli",
+        "options": [
+          {
+            "value": "kullanim:filtre",
+            "label": "Gelişmiş filtreleme"
+          },
+          {
+            "value": "kullanim:alerjen",
+            "label": "Alerjenleri yakalama"
+          },
+          {
+            "value": "kullanim:kolaylik",
+            "label": "Kullanım kolaylığı"
+          },
+          {
+            "value": "kullanim:sert-zemin",
+            "label": "Sert zeminler"
+          },
+          {
+            "value": "kullanim:acik-mutfak",
+            "label": "Açık mutfak"
+          },
+          {
+            "value": "kullanim:evcil",
+            "label": "Evcil hayvanlı evler için"
+          },
+          {
+            "value": "kullanim:derin",
+            "label": "Derinlemesine temizlik"
+          },
+          {
+            "value": "kullanim:islak",
+            "label": "Islak temizlik"
+          },
+          {
+            "value": "kullanim:hizli",
+            "label": "Hızlı ve pratik temizlik"
+          }
+        ]
+      },
+      {
+        "key": "sure",
+        "label": "Çalışma süresi",
+        "options": [
+          {
+            "value": "sure:30",
+            "label": "30 dakika"
+          },
+          {
+            "value": "sure:60",
+            "label": "60 dakika"
+          },
+          {
+            "value": "sure:70",
+            "label": "70 dakika"
+          },
+          {
+            "value": "sure:uzun",
+            "label": "70 dakikadan fazla"
+          }
+        ]
+      },
+      {
+        "key": "hazne",
+        "label": "Hazne hacmi",
+        "options": [
+          {
+            "value": "hazne:05",
+            "label": "0.3-0.5 L (günlük temizlik)"
+          },
+          {
+            "value": "hazne:12",
+            "label": "0.5-1.2 L (daha uzun süreli temizlik)"
+          },
+          {
+            "value": "hazne:16",
+            "label": "1.6 L + (maksimum kapasite)"
+          }
+        ]
+      },
+      {
+        "key": "agirlik",
+        "label": "Ağırlık",
+        "options": [
+          {
+            "value": "agirlik:3",
+            "label": "2.1 kg - 3 kg"
+          },
+          {
+            "value": "agirlik:4",
+            "label": "3.1 kg - 4 kg"
+          },
+          {
+            "value": "agirlik:5",
+            "label": "5.1 kg+"
+          }
+        ]
+      },
+      {
+        "key": "teknoloji",
+        "label": "Teknoloji",
+        "options": [
+          {
+            "value": "teknoloji:akilli-baslik",
+            "label": "Akıllı başlıklar"
+          },
+          {
+            "value": "teknoloji:geri-sayim",
+            "label": "Çalışma süresi geri sayımı"
+          },
+          {
+            "value": "teknoloji:isik",
+            "label": "Işıklı temizleme başlığı"
+          },
+          {
+            "value": "teknoloji:kablosuz",
+            "label": "Kablosuz"
+          },
+          {
+            "value": "teknoloji:lcd",
+            "label": "LCD ekran"
+          },
+          {
+            "value": "teknoloji:batarya",
+            "label": "Tak-çıkar batarya"
+          },
+          {
+            "value": "teknoloji:temizlik-turu",
+            "label": "Temizlik türü algılama"
+          },
+          {
+            "value": "teknoloji:toz-algilama",
+            "label": "Toz algılama"
+          },
+          {
+            "value": "teknoloji:uygulama",
+            "label": "Uygulama bağlantısı"
+          },
+          {
+            "value": "teknoloji:zemin-algilama",
+            "label": "Zemin tipi algılama"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-kablolu-supurge",
+    "name": "Kablolu süpürge",
+    "slug": "kablolu-supurge",
+    "description": "Sınırsız çalışma süresi ve büyük hazne ile kesintisiz güç.",
+    "image": {
+      "src": "/images/catalog/canister-nikel-sari-1.svg",
+      "alt": "Kablolu süpürge",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "heroImage": {
+      "src": "/images/banners/hero-supurge.svg",
+      "alt": "Kablolu süpürge – yakın plan",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "parentSlug": "supurge",
+    "order": 5,
+    "filterGroups": [
+      {
+        "key": "tip",
+        "label": "Tip",
+        "options": [
+          {
+            "value": "tip:kablolu",
+            "label": "Kablolu süpürge"
+          }
+        ]
+      },
+      {
+        "key": "kullanim",
+        "label": "Kullanım şekli",
+        "options": [
+          {
+            "value": "kullanim:sert-zemin",
+            "label": "Sert zeminler"
+          },
+          {
+            "value": "kullanim:evcil",
+            "label": "Evcil hayvanlı evler için"
+          },
+          {
+            "value": "kullanim:derin",
+            "label": "Derinlemesine temizlik"
+          }
+        ]
+      },
+      {
+        "key": "hazne",
+        "label": "Hazne hacmi",
+        "options": [
+          {
+            "value": "hazne:16",
+            "label": "1.6L + (büyük çaplı temizlik işlerinde maksimum kapasite)"
+          }
+        ]
+      },
+      {
+        "key": "agirlik",
+        "label": "Ağırlık",
+        "options": [
+          {
+            "value": "agirlik:5",
+            "label": "5.1kg+"
+          }
+        ]
+      },
+      {
+        "key": "teknoloji",
+        "label": "Teknoloji",
+        "options": [
+          {
+            "value": "teknoloji:toz-algilama",
+            "label": "Toz algılama"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-el-supurgesi",
+    "name": "El süpürgesi",
+    "slug": "el-supurgesi",
+    "description": "Araba, merdiven ve koltuklar için hafif ve güçlü el süpürgeleri.",
+    "image": {
+      "src": "/images/catalog/handheld-gumus-mor-1.svg",
+      "alt": "El süpürgesi",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "heroImage": {
+      "src": "/images/banners/hero-supurge.svg",
+      "alt": "El süpürgesi – yakın plan",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "parentSlug": "supurge",
+    "order": 6,
+    "filterGroups": [
+      {
+        "key": "kullanim",
+        "label": "Kullanım şekli",
+        "options": [
+          {
+            "value": "kullanim:filtre",
+            "label": "Gelişmiş filtreleme"
+          },
+          {
+            "value": "kullanim:alerjen",
+            "label": "Alerjenleri yakalama"
+          },
+          {
+            "value": "kullanim:kolaylik",
+            "label": "Kullanım kolaylığı"
+          },
+          {
+            "value": "kullanim:sert-zemin",
+            "label": "Sert zeminler"
+          },
+          {
+            "value": "kullanim:acik-mutfak",
+            "label": "Açık mutfak"
+          },
+          {
+            "value": "kullanim:evcil",
+            "label": "Evcil hayvanlı evler için"
+          },
+          {
+            "value": "kullanim:derin",
+            "label": "Derinlemesine temizlik"
+          },
+          {
+            "value": "kullanim:islak",
+            "label": "Islak temizlik"
+          },
+          {
+            "value": "kullanim:hizli",
+            "label": "Hızlı ve pratik temizlik"
+          }
+        ]
+      },
+      {
+        "key": "sure",
+        "label": "Çalışma süresi",
+        "options": [
+          {
+            "value": "sure:30",
+            "label": "30 dakika"
+          },
+          {
+            "value": "sure:50",
+            "label": "50 dakika"
+          },
+          {
+            "value": "sure:60",
+            "label": "60 dakika"
+          },
+          {
+            "value": "sure:70",
+            "label": "70 dakika"
+          },
+          {
+            "value": "sure:uzun",
+            "label": "70 dakikadan fazla"
+          }
+        ]
+      },
+      {
+        "key": "hazne",
+        "label": "Hazne hacmi",
+        "options": [
+          {
+            "value": "hazne:03",
+            "label": "0.3 L'ye kadar (küçük temizlik işleri)"
+          },
+          {
+            "value": "hazne:05",
+            "label": "0.3-0.5 L (günlük temizlik)"
+          },
+          {
+            "value": "hazne:12",
+            "label": "0.5-1.2 L (daha uzun süreli temizlik)"
+          },
+          {
+            "value": "hazne:16",
+            "label": "1.6 L + (maksimum kapasite)"
+          }
+        ]
+      },
+      {
+        "key": "agirlik",
+        "label": "Ağırlık",
+        "options": [
+          {
+            "value": "agirlik:2",
+            "label": "2 kg'a kadar"
+          },
+          {
+            "value": "agirlik:3",
+            "label": "2.1 kg - 3 kg"
+          },
+          {
+            "value": "agirlik:4",
+            "label": "3.1 kg - 4 kg"
+          },
+          {
+            "value": "agirlik:5",
+            "label": "5.1 kg+"
+          }
+        ]
+      },
+      {
+        "key": "teknoloji",
+        "label": "Teknoloji",
+        "options": [
+          {
+            "value": "teknoloji:akilli-baslik",
+            "label": "Akıllı başlıklar"
+          },
+          {
+            "value": "teknoloji:geri-sayim",
+            "label": "Çalışma süresi geri sayımı"
+          },
+          {
+            "value": "teknoloji:hepa",
+            "label": "HEPA filtrasyonu"
+          },
+          {
+            "value": "teknoloji:isik",
+            "label": "Işıklı temizleme başlığı"
+          },
+          {
+            "value": "teknoloji:kablosuz",
+            "label": "Kablosuz"
+          },
+          {
+            "value": "teknoloji:lcd",
+            "label": "LCD ekran"
+          },
+          {
+            "value": "teknoloji:batarya",
+            "label": "Tak-çıkar batarya"
+          },
+          {
+            "value": "teknoloji:temizlik-turu",
+            "label": "Temizlik türü algılama"
+          },
+          {
+            "value": "teknoloji:toz-algilama",
+            "label": "Toz algılama"
+          },
+          {
+            "value": "teknoloji:uygulama",
+            "label": "Uygulama bağlantısı"
+          },
+          {
+            "value": "teknoloji:zemin-algilama",
+            "label": "Zemin tipi algılama"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-sac-kurutma",
+    "name": "Saç kurutma makineleri",
+    "slug": "sac-kurutma",
+    "description": "Hızlı kurutma, kontrollü ısı ve parlak sonuçlar.",
+    "image": {
+      "src": "/images/catalog/dryer-mor-bakir-1.svg",
+      "alt": "Saç kurutma makineleri",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "heroImage": {
+      "src": "/images/banners/hero-sac.svg",
+      "alt": "Saç kurutma makineleri – yakın plan",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "parentSlug": "sac-bakimi",
+    "order": 7,
+    "filterGroups": [
+      {
+        "key": "sac-tipi",
+        "label": "Saç tipiniz",
+        "options": [
+          {
+            "value": "sac-tipi:kivircik",
+            "label": "Kıvırcık"
+          },
+          {
+            "value": "sac-tipi:bukleli",
+            "label": "Bukleli"
+          },
+          {
+            "value": "sac-tipi:duz",
+            "label": "Düz"
+          },
+          {
+            "value": "sac-tipi:dalgali",
+            "label": "Dalgalı"
+          }
+        ]
+      },
+      {
+        "key": "kullanim",
+        "label": "Kullanım şekli",
+        "options": [
+          {
+            "value": "kullanim:kivircik-stil",
+            "label": "Kıvırcık ve dalgalı stiller"
+          },
+          {
+            "value": "kullanim:kolaylik",
+            "label": "Kullanım kolaylığı"
+          },
+          {
+            "value": "kullanim:cok-yonlu",
+            "label": "Farklı saç stilleri / Çok yönlü şekillendirme"
+          },
+          {
+            "value": "kullanim:dogal-fon",
+            "label": "Doğal düz fön"
+          },
+          {
+            "value": "kullanim:duz-keskin",
+            "label": "Düz ve keskin saç stilleri"
+          },
+          {
+            "value": "kullanim:hacim",
+            "label": "Hacimli fön"
+          },
+          {
+            "value": "kullanim:islak-kuru",
+            "label": "Islaktan kuruya şekillendirme"
+          },
+          {
+            "value": "kullanim:co",
+            "label": "Aeris Wrap Co"
+          },
+          {
+            "value": "kullanim:seyahat",
+            "label": "Seyahat"
+          }
+        ]
+      },
+      {
+        "key": "agirlik",
+        "label": "Ağırlık",
+        "options": [
+          {
+            "value": "agirlik:2",
+            "label": "2 kg'a kadar"
+          }
+        ]
+      },
+      {
+        "key": "teknoloji",
+        "label": "Teknoloji",
+        "options": [
+          {
+            "value": "teknoloji:air",
+            "label": "Hava çoğaltma teknolojisi"
+          },
+          {
+            "value": "teknoloji:akilli-baslik",
+            "label": "Akıllı başlıklar"
+          },
+          {
+            "value": "teknoloji:asiri-isi",
+            "label": "Aşırı ısı olmadan"
+          },
+          {
+            "value": "teknoloji:flyaway",
+            "label": "Elektriklenmeyi önleme"
+          },
+          {
+            "value": "teknoloji:id",
+            "label": "Kişiye özel bukle programı"
+          },
+          {
+            "value": "teknoloji:iyonizer",
+            "label": "İyonizer"
+          },
+          {
+            "value": "teknoloji:kablosuz",
+            "label": "Kablosuz"
+          },
+          {
+            "value": "teknoloji:kisisel",
+            "label": "Kişiye özel ayarlar"
+          },
+          {
+            "value": "teknoloji:duraklat",
+            "label": "Otomatik duraklatma"
+          },
+          {
+            "value": "teknoloji:sac-derisi",
+            "label": "Saç derisi algılama"
+          },
+          {
+            "value": "teknoloji:uygulama",
+            "label": "Uygulama bağlantısı"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-sac-sekillendirme",
+    "name": "Saç şekillendirme ve kurutma setleri",
+    "slug": "sac-sekillendirme",
+    "description": "Hava akımıyla bukle, dalga ve pürüzsüz stiller.",
+    "image": {
+      "src": "/images/catalog/styler-mor-bakir-1.svg",
+      "alt": "Saç şekillendirme ve kurutma setleri",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "heroImage": {
+      "src": "/images/banners/hero-sac.svg",
+      "alt": "Saç şekillendirme ve kurutma setleri – yakın plan",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "parentSlug": "sac-bakimi",
+    "order": 8,
+    "filterGroups": [
+      {
+        "key": "sac-tipi",
+        "label": "Saç tipiniz",
+        "options": [
+          {
+            "value": "sac-tipi:kivircik",
+            "label": "Kıvırcık"
+          },
+          {
+            "value": "sac-tipi:bukleli",
+            "label": "Bukleli"
+          },
+          {
+            "value": "sac-tipi:duz",
+            "label": "Düz"
+          },
+          {
+            "value": "sac-tipi:dalgali",
+            "label": "Dalgalı"
+          }
+        ]
+      },
+      {
+        "key": "kullanim",
+        "label": "Kullanım şekli",
+        "options": [
+          {
+            "value": "kullanim:kivircik-stil",
+            "label": "Kıvırcık ve dalgalı stiller"
+          },
+          {
+            "value": "kullanim:kolaylik",
+            "label": "Kullanım kolaylığı"
+          },
+          {
+            "value": "kullanim:cok-yonlu",
+            "label": "Farklı saç stilleri / Çok yönlü şekillendirme"
+          },
+          {
+            "value": "kullanim:dogal-fon",
+            "label": "Doğal düz fön"
+          },
+          {
+            "value": "kullanim:duz-keskin",
+            "label": "Düz ve keskin saç stilleri"
+          },
+          {
+            "value": "kullanim:hacim",
+            "label": "Hacimli fön"
+          },
+          {
+            "value": "kullanim:islak-kuru",
+            "label": "Islaktan kuruya şekillendirme"
+          },
+          {
+            "value": "kullanim:co",
+            "label": "Aeris Wrap Co"
+          },
+          {
+            "value": "kullanim:seyahat",
+            "label": "Seyahat"
+          }
+        ]
+      },
+      {
+        "key": "agirlik",
+        "label": "Ağırlık",
+        "options": [
+          {
+            "value": "agirlik:2",
+            "label": "2 kg'a kadar"
+          }
+        ]
+      },
+      {
+        "key": "teknoloji",
+        "label": "Teknoloji",
+        "options": [
+          {
+            "value": "teknoloji:air",
+            "label": "Hava çoğaltma teknolojisi"
+          },
+          {
+            "value": "teknoloji:akilli-baslik",
+            "label": "Akıllı başlıklar"
+          },
+          {
+            "value": "teknoloji:asiri-isi",
+            "label": "Aşırı ısı olmadan"
+          },
+          {
+            "value": "teknoloji:flyaway",
+            "label": "Elektriklenmeyi önleme"
+          },
+          {
+            "value": "teknoloji:id",
+            "label": "Kişiye özel bukle programı"
+          },
+          {
+            "value": "teknoloji:iyonizer",
+            "label": "İyonizer"
+          },
+          {
+            "value": "teknoloji:kablosuz",
+            "label": "Kablosuz"
+          },
+          {
+            "value": "teknoloji:kisisel",
+            "label": "Kişiye özel ayarlar"
+          },
+          {
+            "value": "teknoloji:duraklat",
+            "label": "Otomatik duraklatma"
+          },
+          {
+            "value": "teknoloji:sac-derisi",
+            "label": "Saç derisi algılama"
+          },
+          {
+            "value": "teknoloji:uygulama",
+            "label": "Uygulama bağlantısı"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-sac-duzlestirici",
+    "name": "Saç düzleştiriciler",
+    "slug": "sac-duzlestirici",
+    "description": "Islak saçtan kuruya, hava ile düzleştirme.",
+    "image": {
+      "src": "/images/catalog/straightener-mor-bakir-1.svg",
+      "alt": "Saç düzleştiriciler",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "heroImage": {
+      "src": "/images/banners/hero-sac.svg",
+      "alt": "Saç düzleştiriciler – yakın plan",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "parentSlug": "sac-bakimi",
+    "order": 9,
+    "filterGroups": [
+      {
+        "key": "sac-tipi",
+        "label": "Saç tipiniz",
+        "options": [
+          {
+            "value": "sac-tipi:kivircik",
+            "label": "Kıvırcık"
+          },
+          {
+            "value": "sac-tipi:bukleli",
+            "label": "Bukleli"
+          },
+          {
+            "value": "sac-tipi:duz",
+            "label": "Düz"
+          },
+          {
+            "value": "sac-tipi:dalgali",
+            "label": "Dalgalı"
+          }
+        ]
+      },
+      {
+        "key": "kullanim",
+        "label": "Kullanım şekli",
+        "options": [
+          {
+            "value": "kullanim:kivircik-stil",
+            "label": "Kıvırcık ve dalgalı stiller"
+          },
+          {
+            "value": "kullanim:kolaylik",
+            "label": "Kullanım kolaylığı"
+          },
+          {
+            "value": "kullanim:cok-yonlu",
+            "label": "Farklı saç stilleri / Çok yönlü şekillendirme"
+          },
+          {
+            "value": "kullanim:dogal-fon",
+            "label": "Doğal düz fön"
+          },
+          {
+            "value": "kullanim:duz-keskin",
+            "label": "Düz ve keskin saç stilleri"
+          },
+          {
+            "value": "kullanim:hacim",
+            "label": "Hacimli fön"
+          },
+          {
+            "value": "kullanim:islak-kuru",
+            "label": "Islaktan kuruya şekillendirme"
+          },
+          {
+            "value": "kullanim:co",
+            "label": "Aeris Wrap Co"
+          },
+          {
+            "value": "kullanim:seyahat",
+            "label": "Seyahat"
+          }
+        ]
+      },
+      {
+        "key": "agirlik",
+        "label": "Ağırlık",
+        "options": [
+          {
+            "value": "agirlik:2",
+            "label": "2 kg'a kadar"
+          }
+        ]
+      },
+      {
+        "key": "teknoloji",
+        "label": "Teknoloji",
+        "options": [
+          {
+            "value": "teknoloji:air",
+            "label": "Hava çoğaltma teknolojisi"
+          },
+          {
+            "value": "teknoloji:akilli-baslik",
+            "label": "Akıllı başlıklar"
+          },
+          {
+            "value": "teknoloji:asiri-isi",
+            "label": "Aşırı ısı olmadan"
+          },
+          {
+            "value": "teknoloji:flyaway",
+            "label": "Elektriklenmeyi önleme"
+          },
+          {
+            "value": "teknoloji:id",
+            "label": "Kişiye özel bukle programı"
+          },
+          {
+            "value": "teknoloji:iyonizer",
+            "label": "İyonizer"
+          },
+          {
+            "value": "teknoloji:kablosuz",
+            "label": "Kablosuz"
+          },
+          {
+            "value": "teknoloji:kisisel",
+            "label": "Kişiye özel ayarlar"
+          },
+          {
+            "value": "teknoloji:duraklat",
+            "label": "Otomatik duraklatma"
+          },
+          {
+            "value": "teknoloji:sac-derisi",
+            "label": "Saç derisi algılama"
+          },
+          {
+            "value": "teknoloji:uygulama",
+            "label": "Uygulama bağlantısı"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-sac-bakim-urunleri",
+    "name": "Saç bakım ve şekillendirme ürünleri",
+    "slug": "sac-bakim-urunleri",
+    "description": "Makinelerinizle uyumlu bakım ve şekillendirme formülleri.",
+    "image": {
+      "src": "/images/catalog/bottle-beyaz-altin-1.svg",
+      "alt": "Saç bakım ve şekillendirme ürünleri",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "heroImage": {
+      "src": "/images/banners/hero-sac.svg",
+      "alt": "Saç bakım ve şekillendirme ürünleri – yakın plan",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "parentSlug": "sac-bakimi",
+    "order": 10,
+    "filterGroups": [
+      {
+        "key": "sac-tipi",
+        "label": "Saç tipiniz",
+        "options": [
+          {
+            "value": "sac-tipi:kivircik",
+            "label": "Kıvırcık"
+          },
+          {
+            "value": "sac-tipi:bukleli",
+            "label": "Bukleli"
+          },
+          {
+            "value": "sac-tipi:duz",
+            "label": "Düz"
+          },
+          {
+            "value": "sac-tipi:dalgali",
+            "label": "Dalgalı"
+          }
+        ]
+      },
+      {
+        "key": "kullanim",
+        "label": "Kullanım şekli",
+        "options": [
+          {
+            "value": "kullanim:sonrasi",
+            "label": "Şekillendirme sonrası"
+          },
+          {
+            "value": "kullanim:oncesi",
+            "label": "Şekillendirme öncesi"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-agiz-dusu",
+    "name": "Ağız duşları",
+    "slug": "agiz-dusu",
+    "description": "Diş aralarını su jetiyle nazikçe temizler.",
+    "image": {
+      "src": "/images/catalog/oral-beyaz-gumus-1.svg",
+      "alt": "Ağız duşları",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "heroImage": {
+      "src": "/images/banners/hero-agiz.svg",
+      "alt": "Ağız duşları – yakın plan",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "parentSlug": "agiz-bakimi",
+    "order": 11,
+    "filterGroups": [
+      {
+        "key": "tip",
+        "label": "Tip",
+        "options": [
+          {
+            "value": "tip:formulasyon",
+            "label": "Formülasyon"
+          }
+        ]
+      },
+      {
+        "key": "kullanim",
+        "label": "Kullanım şekli",
+        "options": [
+          {
+            "value": "kullanim:beyazlatma",
+            "label": "Beyazlatma"
+          },
+          {
+            "value": "kullanim:hassas",
+            "label": "Hassas"
+          },
+          {
+            "value": "kullanim:derin",
+            "label": "Derin temizlik"
+          },
+          {
+            "value": "kullanim:dis-eti",
+            "label": "Diş eti sağlığı"
+          },
+          {
+            "value": "kullanim:su-jeti",
+            "label": "Su jetiyle temizleme / arayüz temizliği"
+          },
+          {
+            "value": "kullanim:nefes",
+            "label": "Nefesi ferahlatır"
+          }
+        ]
+      },
+      {
+        "key": "agirlik",
+        "label": "Ağırlık",
+        "options": [
+          {
+            "value": "agirlik:2",
+            "label": "2 kg'a kadar"
+          }
+        ]
+      },
+      {
+        "key": "teknoloji",
+        "label": "Teknoloji",
+        "options": [
+          {
+            "value": "teknoloji:basinc",
+            "label": "Basınç algılama"
+          },
+          {
+            "value": "teknoloji:su-jeti",
+            "label": "Entegre su jetiyle temizleme özelliği"
+          },
+          {
+            "value": "teknoloji:kamera",
+            "label": "Ağız içi kamera"
+          },
+          {
+            "value": "teknoloji:uygulama",
+            "label": "Uygulama bağlantısı"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-yedek-baslik",
+    "name": "Yedek başlıklar",
+    "slug": "yedek-baslik",
+    "description": "Ağız duşunuz için orijinal yedek başlıklar.",
+    "image": {
+      "src": "/images/catalog/oralhead-beyaz-gumus-1.svg",
+      "alt": "Yedek başlıklar",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "heroImage": {
+      "src": "/images/banners/hero-agiz.svg",
+      "alt": "Yedek başlıklar – yakın plan",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "parentSlug": "agiz-bakimi",
+    "order": 12,
+    "filterGroups": [
+      {
+        "key": "tip",
+        "label": "Tip",
+        "options": [
+          {
+            "value": "tip:formulasyon",
+            "label": "Formülasyon"
+          }
+        ]
+      },
+      {
+        "key": "kullanim",
+        "label": "Kullanım şekli",
+        "options": [
+          {
+            "value": "kullanim:beyazlatma",
+            "label": "Beyazlatma"
+          },
+          {
+            "value": "kullanim:hassas",
+            "label": "Hassas"
+          },
+          {
+            "value": "kullanim:derin",
+            "label": "Derin temizlik"
+          },
+          {
+            "value": "kullanim:dis-eti",
+            "label": "Diş eti sağlığı"
+          },
+          {
+            "value": "kullanim:su-jeti",
+            "label": "Su jetiyle temizleme / arayüz temizliği"
+          },
+          {
+            "value": "kullanim:nefes",
+            "label": "Nefesi ferahlatır"
+          }
+        ]
+      },
+      {
+        "key": "agirlik",
+        "label": "Ağırlık",
+        "options": [
+          {
+            "value": "agirlik:2",
+            "label": "2 kg'a kadar"
+          }
+        ]
+      },
+      {
+        "key": "teknoloji",
+        "label": "Teknoloji",
+        "options": [
+          {
+            "value": "teknoloji:basinc",
+            "label": "Basınç algılama"
+          },
+          {
+            "value": "teknoloji:su-jeti",
+            "label": "Entegre su jetiyle temizleme özelliği"
+          },
+          {
+            "value": "teknoloji:kamera",
+            "label": "Ağız içi kamera"
+          },
+          {
+            "value": "teknoloji:uygulama",
+            "label": "Uygulama bağlantısı"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-hava-temizleyici",
+    "name": "Hava temizleyici fanlar",
+    "slug": "hava-temizleyici",
+    "description": "Ultra ince partikülleri yakalar, havayı tüm odaya yayar.",
+    "image": {
+      "src": "/images/catalog/purifier-lacivert-kobalt-1.svg",
+      "alt": "Hava temizleyici fanlar",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "heroImage": {
+      "src": "/images/banners/hero-hava.svg",
+      "alt": "Hava temizleyici fanlar – yakın plan",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "parentSlug": "hava-kalitesi",
+    "order": 13,
+    "filterGroups": [
+      {
+        "key": "tip",
+        "label": "Tip",
+        "options": [
+          {
+            "value": "tip:temizleyici",
+            "label": "Hava temizleyiciler"
+          },
+          {
+            "value": "tip:nemlendirme",
+            "label": "Nemlendirme özellikli hava temizleyiciler"
+          }
+        ]
+      },
+      {
+        "key": "kullanim",
+        "label": "Kullanım şekli",
+        "options": [
+          {
+            "value": "kullanim:filtre",
+            "label": "Gelişmiş filtreleme"
+          },
+          {
+            "value": "kullanim:alerjen",
+            "label": "Alerjenleri yakalama"
+          },
+          {
+            "value": "kullanim:cok-yonlu",
+            "label": "Çok fonksiyonlu"
+          },
+          {
+            "value": "kullanim:acik-mutfak",
+            "label": "Açık mutfak"
+          },
+          {
+            "value": "kullanim:evcil",
+            "label": "Evcil hayvanlı evler için"
+          },
+          {
+            "value": "kullanim:serinletme",
+            "label": "Serinletme"
+          },
+          {
+            "value": "kullanim:isitma",
+            "label": "Isıtma ve hava temizleme"
+          },
+          {
+            "value": "kullanim:nem",
+            "label": "Nemlendirme ve hava temizleme"
+          }
+        ]
+      },
+      {
+        "key": "agirlik",
+        "label": "Ağırlık",
+        "options": [
+          {
+            "value": "agirlik:2",
+            "label": "2 kg'a kadar"
+          },
+          {
+            "value": "agirlik:4",
+            "label": "3.1 - 4 kg"
+          },
+          {
+            "value": "agirlik:5",
+            "label": "4.1 - 5 kg"
+          },
+          {
+            "value": "agirlik:6",
+            "label": "5.1 kg+"
+          }
+        ]
+      },
+      {
+        "key": "teknoloji",
+        "label": "Teknoloji",
+        "options": [
+          {
+            "value": "teknoloji:esinti",
+            "label": "Esinti modu"
+          },
+          {
+            "value": "teknoloji:hepa",
+            "label": "HEPA filtrasyonu"
+          },
+          {
+            "value": "teknoloji:kablosuz",
+            "label": "Kablosuz"
+          },
+          {
+            "value": "teknoloji:lcd",
+            "label": "LCD ekran"
+          },
+          {
+            "value": "teknoloji:uygulama",
+            "label": "Uygulama bağlantısı"
+          },
+          {
+            "value": "teknoloji:filtre-omru",
+            "label": "Uzun filtre ömrü"
+          },
+          {
+            "value": "teknoloji:auto",
+            "label": "Auto mod"
+          },
+          {
+            "value": "teknoloji:gece",
+            "label": "Gece modu"
+          },
+          {
+            "value": "teknoloji:no2",
+            "label": "Gelişmiş NO2 yakalama"
+          },
+          {
+            "value": "teknoloji:formaldehit",
+            "label": "Formaldehit sensörü"
+          },
+          {
+            "value": "teknoloji:co2",
+            "label": "CO₂ sensörü"
+          },
+          {
+            "value": "teknoloji:hush",
+            "label": "Sessiz jet hava akışı"
+          },
+          {
+            "value": "teknoloji:tasinabilir",
+            "label": "Taşınabilir"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-isitici-hava-temizleyici",
+    "name": "Isıtıcı özellikli hava temizleyiciler",
+    "slug": "isitici-hava-temizleyici",
+    "description": "Kışın ısıtır, yazın serinletir, yıl boyu temizler.",
+    "image": {
+      "src": "/images/catalog/heater-beyaz-gumus-1.svg",
+      "alt": "Isıtıcı özellikli hava temizleyiciler",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "heroImage": {
+      "src": "/images/banners/hero-hava.svg",
+      "alt": "Isıtıcı özellikli hava temizleyiciler – yakın plan",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "parentSlug": "hava-kalitesi",
+    "order": 14,
+    "filterGroups": [
+      {
+        "key": "tip",
+        "label": "Tip",
+        "options": [
+          {
+            "value": "tip:temizleyici",
+            "label": "Hava temizleyiciler"
+          },
+          {
+            "value": "tip:nemlendirme",
+            "label": "Nemlendirme özellikli hava temizleyiciler"
+          }
+        ]
+      },
+      {
+        "key": "kullanim",
+        "label": "Kullanım şekli",
+        "options": [
+          {
+            "value": "kullanim:filtre",
+            "label": "Gelişmiş filtreleme"
+          },
+          {
+            "value": "kullanim:alerjen",
+            "label": "Alerjenleri yakalama"
+          },
+          {
+            "value": "kullanim:cok-yonlu",
+            "label": "Çok fonksiyonlu"
+          },
+          {
+            "value": "kullanim:acik-mutfak",
+            "label": "Açık mutfak"
+          },
+          {
+            "value": "kullanim:evcil",
+            "label": "Evcil hayvanlı evler için"
+          },
+          {
+            "value": "kullanim:serinletme",
+            "label": "Serinletme"
+          },
+          {
+            "value": "kullanim:isitma",
+            "label": "Isıtma ve hava temizleme"
+          },
+          {
+            "value": "kullanim:nem",
+            "label": "Nemlendirme ve hava temizleme"
+          }
+        ]
+      },
+      {
+        "key": "agirlik",
+        "label": "Ağırlık",
+        "options": [
+          {
+            "value": "agirlik:2",
+            "label": "2 kg'a kadar"
+          },
+          {
+            "value": "agirlik:4",
+            "label": "3.1 - 4 kg"
+          },
+          {
+            "value": "agirlik:5",
+            "label": "4.1 - 5 kg"
+          },
+          {
+            "value": "agirlik:6",
+            "label": "5.1 kg+"
+          }
+        ]
+      },
+      {
+        "key": "teknoloji",
+        "label": "Teknoloji",
+        "options": [
+          {
+            "value": "teknoloji:esinti",
+            "label": "Esinti modu"
+          },
+          {
+            "value": "teknoloji:hepa",
+            "label": "HEPA filtrasyonu"
+          },
+          {
+            "value": "teknoloji:kablosuz",
+            "label": "Kablosuz"
+          },
+          {
+            "value": "teknoloji:lcd",
+            "label": "LCD ekran"
+          },
+          {
+            "value": "teknoloji:uygulama",
+            "label": "Uygulama bağlantısı"
+          },
+          {
+            "value": "teknoloji:filtre-omru",
+            "label": "Uzun filtre ömrü"
+          },
+          {
+            "value": "teknoloji:auto",
+            "label": "Auto mod"
+          },
+          {
+            "value": "teknoloji:gece",
+            "label": "Gece modu"
+          },
+          {
+            "value": "teknoloji:no2",
+            "label": "Gelişmiş NO2 yakalama"
+          },
+          {
+            "value": "teknoloji:formaldehit",
+            "label": "Formaldehit sensörü"
+          },
+          {
+            "value": "teknoloji:co2",
+            "label": "CO₂ sensörü"
+          },
+          {
+            "value": "teknoloji:hush",
+            "label": "Sessiz jet hava akışı"
+          },
+          {
+            "value": "teknoloji:tasinabilir",
+            "label": "Taşınabilir"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-nemlendirici",
+    "name": "Nemlendirici hava temizleyiciler",
+    "slug": "nemlendirici",
+    "description": "Hijyenik nemlendirme ve hava temizleme bir arada.",
+    "image": {
+      "src": "/images/catalog/humidifier-beyaz-altin-1.svg",
+      "alt": "Nemlendirici hava temizleyiciler",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "heroImage": {
+      "src": "/images/banners/hero-hava.svg",
+      "alt": "Nemlendirici hava temizleyiciler – yakın plan",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "parentSlug": "hava-kalitesi",
+    "order": 15,
+    "filterGroups": [
+      {
+        "key": "tip",
+        "label": "Tip",
+        "options": [
+          {
+            "value": "tip:temizleyici",
+            "label": "Hava temizleyiciler"
+          },
+          {
+            "value": "tip:nemlendirme",
+            "label": "Nemlendirme özellikli hava temizleyiciler"
+          }
+        ]
+      },
+      {
+        "key": "kullanim",
+        "label": "Kullanım şekli",
+        "options": [
+          {
+            "value": "kullanim:filtre",
+            "label": "Gelişmiş filtreleme"
+          },
+          {
+            "value": "kullanim:alerjen",
+            "label": "Alerjenleri yakalama"
+          },
+          {
+            "value": "kullanim:cok-yonlu",
+            "label": "Çok fonksiyonlu"
+          },
+          {
+            "value": "kullanim:acik-mutfak",
+            "label": "Açık mutfak"
+          },
+          {
+            "value": "kullanim:evcil",
+            "label": "Evcil hayvanlı evler için"
+          },
+          {
+            "value": "kullanim:serinletme",
+            "label": "Serinletme"
+          },
+          {
+            "value": "kullanim:isitma",
+            "label": "Isıtma ve hava temizleme"
+          },
+          {
+            "value": "kullanim:nem",
+            "label": "Nemlendirme ve hava temizleme"
+          }
+        ]
+      },
+      {
+        "key": "agirlik",
+        "label": "Ağırlık",
+        "options": [
+          {
+            "value": "agirlik:2",
+            "label": "2 kg'a kadar"
+          },
+          {
+            "value": "agirlik:4",
+            "label": "3.1 - 4 kg"
+          },
+          {
+            "value": "agirlik:5",
+            "label": "4.1 - 5 kg"
+          },
+          {
+            "value": "agirlik:6",
+            "label": "5.1 kg+"
+          }
+        ]
+      },
+      {
+        "key": "teknoloji",
+        "label": "Teknoloji",
+        "options": [
+          {
+            "value": "teknoloji:esinti",
+            "label": "Esinti modu"
+          },
+          {
+            "value": "teknoloji:hepa",
+            "label": "HEPA filtrasyonu"
+          },
+          {
+            "value": "teknoloji:kablosuz",
+            "label": "Kablosuz"
+          },
+          {
+            "value": "teknoloji:lcd",
+            "label": "LCD ekran"
+          },
+          {
+            "value": "teknoloji:uygulama",
+            "label": "Uygulama bağlantısı"
+          },
+          {
+            "value": "teknoloji:filtre-omru",
+            "label": "Uzun filtre ömrü"
+          },
+          {
+            "value": "teknoloji:auto",
+            "label": "Auto mod"
+          },
+          {
+            "value": "teknoloji:gece",
+            "label": "Gece modu"
+          },
+          {
+            "value": "teknoloji:no2",
+            "label": "Gelişmiş NO2 yakalama"
+          },
+          {
+            "value": "teknoloji:formaldehit",
+            "label": "Formaldehit sensörü"
+          },
+          {
+            "value": "teknoloji:co2",
+            "label": "CO₂ sensörü"
+          },
+          {
+            "value": "teknoloji:hush",
+            "label": "Sessiz jet hava akışı"
+          },
+          {
+            "value": "teknoloji:tasinabilir",
+            "label": "Taşınabilir"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-tasinabilir-fan",
+    "name": "Taşınabilir fanlar",
+    "slug": "tasinabilir-fan",
+    "description": "Masaüstü ve kişisel kullanım için sessiz serinlik.",
+    "image": {
+      "src": "/images/catalog/fan-tas-yesil-1.svg",
+      "alt": "Taşınabilir fanlar",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "heroImage": {
+      "src": "/images/banners/hero-hava.svg",
+      "alt": "Taşınabilir fanlar – yakın plan",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "parentSlug": "hava-kalitesi",
+    "order": 16,
+    "filterGroups": [
+      {
+        "key": "tip",
+        "label": "Tip",
+        "options": [
+          {
+            "value": "tip:temizleyici",
+            "label": "Hava temizleyiciler"
+          },
+          {
+            "value": "tip:nemlendirme",
+            "label": "Nemlendirme özellikli hava temizleyiciler"
+          }
+        ]
+      },
+      {
+        "key": "kullanim",
+        "label": "Kullanım şekli",
+        "options": [
+          {
+            "value": "kullanim:filtre",
+            "label": "Gelişmiş filtreleme"
+          },
+          {
+            "value": "kullanim:alerjen",
+            "label": "Alerjenleri yakalama"
+          },
+          {
+            "value": "kullanim:cok-yonlu",
+            "label": "Çok fonksiyonlu"
+          },
+          {
+            "value": "kullanim:acik-mutfak",
+            "label": "Açık mutfak"
+          },
+          {
+            "value": "kullanim:evcil",
+            "label": "Evcil hayvanlı evler için"
+          },
+          {
+            "value": "kullanim:serinletme",
+            "label": "Serinletme"
+          },
+          {
+            "value": "kullanim:isitma",
+            "label": "Isıtma ve hava temizleme"
+          },
+          {
+            "value": "kullanim:nem",
+            "label": "Nemlendirme ve hava temizleme"
+          }
+        ]
+      },
+      {
+        "key": "agirlik",
+        "label": "Ağırlık",
+        "options": [
+          {
+            "value": "agirlik:2",
+            "label": "2 kg'a kadar"
+          },
+          {
+            "value": "agirlik:4",
+            "label": "3.1 - 4 kg"
+          },
+          {
+            "value": "agirlik:5",
+            "label": "4.1 - 5 kg"
+          },
+          {
+            "value": "agirlik:6",
+            "label": "5.1 kg+"
+          }
+        ]
+      },
+      {
+        "key": "teknoloji",
+        "label": "Teknoloji",
+        "options": [
+          {
+            "value": "teknoloji:esinti",
+            "label": "Esinti modu"
+          },
+          {
+            "value": "teknoloji:hepa",
+            "label": "HEPA filtrasyonu"
+          },
+          {
+            "value": "teknoloji:kablosuz",
+            "label": "Kablosuz"
+          },
+          {
+            "value": "teknoloji:lcd",
+            "label": "LCD ekran"
+          },
+          {
+            "value": "teknoloji:uygulama",
+            "label": "Uygulama bağlantısı"
+          },
+          {
+            "value": "teknoloji:filtre-omru",
+            "label": "Uzun filtre ömrü"
+          },
+          {
+            "value": "teknoloji:auto",
+            "label": "Auto mod"
+          },
+          {
+            "value": "teknoloji:gece",
+            "label": "Gece modu"
+          },
+          {
+            "value": "teknoloji:no2",
+            "label": "Gelişmiş NO2 yakalama"
+          },
+          {
+            "value": "teknoloji:formaldehit",
+            "label": "Formaldehit sensörü"
+          },
+          {
+            "value": "teknoloji:co2",
+            "label": "CO₂ sensörü"
+          },
+          {
+            "value": "teknoloji:hush",
+            "label": "Sessiz jet hava akışı"
+          },
+          {
+            "value": "teknoloji:tasinabilir",
+            "label": "Taşınabilir"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-masa-lambasi",
+    "name": "Masa lambaları",
+    "slug": "masa-lambasi",
+    "description": "Gün ışığını takip eden akıllı aydınlatma.",
+    "image": {
+      "src": "/images/catalog/desklamp-siyah-nikel-1.svg",
+      "alt": "Masa lambaları",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "heroImage": {
+      "src": "/images/banners/hero-aydinlatma.svg",
+      "alt": "Masa lambaları – yakın plan",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "parentSlug": "aydinlatma",
+    "order": 17,
+    "filterGroups": []
+  },
+  {
+    "id": "cat-ayakli-lamba",
+    "name": "Ayaklı lambalar",
+    "slug": "ayakli-lamba",
+    "description": "Geniş alanlar için çift yönlü aydınlatma.",
+    "image": {
+      "src": "/images/catalog/floorlamp-siyah-nikel-1.svg",
+      "alt": "Ayaklı lambalar",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "heroImage": {
+      "src": "/images/banners/hero-aydinlatma.svg",
+      "alt": "Ayaklı lambalar – yakın plan",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "parentSlug": "aydinlatma",
+    "order": 18,
+    "filterGroups": []
+  },
+  {
+    "id": "cat-supurge-aksesuarlari",
+    "name": "Süpürge aksesuarları",
+    "slug": "supurge-aksesuarlari",
+    "description": "Başlıklar, stantlar ve yedek bataryalar.",
+    "image": {
+      "src": "/images/catalog/tool-siyah-nikel-1.svg",
+      "alt": "Süpürge aksesuarları",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "heroImage": {
+      "src": "/images/banners/hero-supurge.svg",
+      "alt": "Süpürge aksesuarları – yakın plan",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "parentSlug": "aksesuar",
+    "order": 19,
+    "filterGroups": [
+      {
+        "key": "cihaz",
+        "label": "Kullanım şekli",
+        "options": [
+          {
+            "value": "cihaz:mcar",
+            "label": "Cyclon Mini Car (CMC)"
+          },
+          {
+            "value": "cihaz:mh2",
+            "label": "Cyclon Mini H2 (CMH)"
+          },
+          {
+            "value": "cihaz:x3",
+            "label": "Cyclon X3 (CX3)"
+          },
+          {
+            "value": "cihaz:x5o",
+            "label": "Cyclon X5 Origin (CX5O)"
+          },
+          {
+            "value": "cihaz:x5k",
+            "label": "Cyclon X5 Konik (CX5K)"
+          },
+          {
+            "value": "cihaz:x5a",
+            "label": "Cyclon X5 Aqua (CX5A)"
+          },
+          {
+            "value": "cihaz:x7s",
+            "label": "Cyclon X7 Slim (CX7S)"
+          },
+          {
+            "value": "cihaz:x7d",
+            "label": "Cyclon X7 Detect (CX7D)"
+          },
+          {
+            "value": "cihaz:x7a",
+            "label": "Cyclon X7 Aqua (CX7A)"
+          },
+          {
+            "value": "cihaz:x9",
+            "label": "Cyclon X9 (CX9)"
+          },
+          {
+            "value": "cihaz:x9abs",
+            "label": "Cyclon X9 Absolute (CX9B)"
+          },
+          {
+            "value": "cihaz:x9a",
+            "label": "Cyclon X9 Aqua (CX9A)"
+          },
+          {
+            "value": "cihaz:sph",
+            "label": "Cyclon Sphere (CSP)"
+          },
+          {
+            "value": "cihaz:sphk",
+            "label": "Cyclon Sphere Konik (CSK)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-sac-bakim-aksesuarlari",
+    "name": "Saç bakım aksesuarları",
+    "slug": "sac-bakim-aksesuarlari",
+    "description": "Seyahat çantaları, stantlar ve ek başlıklar.",
+    "image": {
+      "src": "/images/catalog/case-siyah-nikel-1.svg",
+      "alt": "Saç bakım aksesuarları",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "heroImage": {
+      "src": "/images/banners/hero-supurge.svg",
+      "alt": "Saç bakım aksesuarları – yakın plan",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "parentSlug": "aksesuar",
+    "order": 20,
+    "filterGroups": [
+      {
+        "key": "uyum",
+        "label": "Kullanım şekli",
+        "options": [
+          {
+            "value": "uyum:sonic",
+            "label": "Aeris Sonic ve Sonic Travel"
+          },
+          {
+            "value": "uyum:neural",
+            "label": "Aeris Sonic Neural"
+          },
+          {
+            "value": "uyum:sonic-pro",
+            "label": "Aeris Sonic Pro"
+          },
+          {
+            "value": "uyum:sleek-air",
+            "label": "Sleek Air"
+          },
+          {
+            "value": "uyum:sleek-plate",
+            "label": "Sleek Plate"
+          },
+          {
+            "value": "uyum:wrap",
+            "label": "Aeris Wrap"
+          },
+          {
+            "value": "uyum:wrap-id",
+            "label": "Aeris Wrap i.d"
+          },
+          {
+            "value": "uyum:wrap-co",
+            "label": "Aeris Wrap Co"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-filtreler",
+    "name": "Yedek filtreler",
+    "slug": "filtreler",
+    "description": "Hava temizleyiciniz için orijinal filtreler.",
+    "image": {
+      "src": "/images/catalog/filter-beyaz-gumus-1.svg",
+      "alt": "Yedek filtreler",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "heroImage": {
+      "src": "/images/banners/hero-supurge.svg",
+      "alt": "Yedek filtreler – yakın plan",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "parentSlug": "aksesuar",
+    "order": 21,
+    "filterGroups": [
+      {
+        "key": "uyum",
+        "label": "Kullanım şekli",
+        "options": [
+          {
+            "value": "uyum:compact",
+            "label": "Purea Compact"
+          },
+          {
+            "value": "uyum:tower",
+            "label": "Purea Tower"
+          },
+          {
+            "value": "uyum:big",
+            "label": "Purea Big Quiet"
+          },
+          {
+            "value": "uyum:hotcool",
+            "label": "Purea Hot+Cool"
+          },
+          {
+            "value": "uyum:humid",
+            "label": "Purea Humid+"
+          },
+          {
+            "value": "uyum:breeze",
+            "label": "Purea Breeze"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-dis-macunu-agiz-suyu",
+    "name": "Diş macunu ve ağız bakım suyu",
+    "slug": "dis-macunu-agiz-suyu",
+    "description": "Günlük ağız bakımı için macun ve bakım suları.",
+    "image": {
+      "src": "/images/extra/tube-tas-yesil.svg",
+      "alt": "Diş macunu ve ağız bakım suyu",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "heroImage": {
+      "src": "/images/banners/hero-agiz.svg",
+      "alt": "Yedek başlıklar – yakın plan",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "parentSlug": "agiz-bakimi",
+    "order": 27,
+    "filterGroups": [
+      {
+        "key": "tip",
+        "label": "Tip",
+        "options": [
+          {
+            "value": "tip:formulasyon",
+            "label": "Formülasyon"
+          }
+        ]
+      },
+      {
+        "key": "kullanim",
+        "label": "Kullanım şekli",
+        "options": [
+          {
+            "value": "kullanim:beyazlatma",
+            "label": "Beyazlatma"
+          },
+          {
+            "value": "kullanim:hassas",
+            "label": "Hassas"
+          },
+          {
+            "value": "kullanim:derin",
+            "label": "Derin temizlik"
+          },
+          {
+            "value": "kullanim:dis-eti",
+            "label": "Diş eti sağlığı"
+          },
+          {
+            "value": "kullanim:su-jeti",
+            "label": "Su jetiyle temizleme / arayüz temizliği"
+          },
+          {
+            "value": "kullanim:nefes",
+            "label": "Nefesi ferahlatır"
+          }
+        ]
+      },
+      {
+        "key": "agirlik",
+        "label": "Ağırlık",
+        "options": [
+          {
+            "value": "agirlik:2",
+            "label": "2 kg'a kadar"
+          }
+        ]
+      },
+      {
+        "key": "teknoloji",
+        "label": "Teknoloji",
+        "options": [
+          {
+            "value": "teknoloji:basinc",
+            "label": "Basınç algılama"
+          },
+          {
+            "value": "teknoloji:su-jeti",
+            "label": "Entegre su jetiyle temizleme özelliği"
+          },
+          {
+            "value": "teknoloji:kamera",
+            "label": "Ağız içi kamera"
+          },
+          {
+            "value": "teknoloji:uygulama",
+            "label": "Uygulama bağlantısı"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-sac-sekillendirme-fircasi",
+    "name": "Saç şekillendirme fırçası",
+    "slug": "sac-sekillendirme-fircasi",
+    "description": "Islak saçtan başlayarak kurutun ve şekillendirin.",
+    "image": {
+      "src": "/images/catalog/styler-mor-bakir-1.svg",
+      "alt": "Saç şekillendirme ve kurutma setleri",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "heroImage": {
+      "src": "/images/banners/hero-sac.svg",
+      "alt": "Saç şekillendirme ve kurutma setleri – yakın plan",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "parentSlug": "sac-bakimi",
+    "order": 28,
+    "filterGroups": [
+      {
+        "key": "sac-tipi",
+        "label": "Saç tipiniz",
+        "options": [
+          {
+            "value": "sac-tipi:kivircik",
+            "label": "Kıvırcık"
+          },
+          {
+            "value": "sac-tipi:bukleli",
+            "label": "Bukleli"
+          },
+          {
+            "value": "sac-tipi:duz",
+            "label": "Düz"
+          },
+          {
+            "value": "sac-tipi:dalgali",
+            "label": "Dalgalı"
+          }
+        ]
+      },
+      {
+        "key": "kullanim",
+        "label": "Kullanım şekli",
+        "options": [
+          {
+            "value": "kullanim:kivircik-stil",
+            "label": "Kıvırcık ve dalgalı stiller"
+          },
+          {
+            "value": "kullanim:kolaylik",
+            "label": "Kullanım kolaylığı"
+          },
+          {
+            "value": "kullanim:cok-yonlu",
+            "label": "Farklı saç stilleri / Çok yönlü şekillendirme"
+          },
+          {
+            "value": "kullanim:dogal-fon",
+            "label": "Doğal düz fön"
+          },
+          {
+            "value": "kullanim:duz-keskin",
+            "label": "Düz ve keskin saç stilleri"
+          },
+          {
+            "value": "kullanim:hacim",
+            "label": "Hacimli fön"
+          },
+          {
+            "value": "kullanim:islak-kuru",
+            "label": "Islaktan kuruya şekillendirme"
+          },
+          {
+            "value": "kullanim:co",
+            "label": "Aeris Wrap Co"
+          },
+          {
+            "value": "kullanim:seyahat",
+            "label": "Seyahat"
+          }
+        ]
+      },
+      {
+        "key": "agirlik",
+        "label": "Ağırlık",
+        "options": [
+          {
+            "value": "agirlik:2",
+            "label": "2 kg'a kadar"
+          }
+        ]
+      },
+      {
+        "key": "teknoloji",
+        "label": "Teknoloji",
+        "options": [
+          {
+            "value": "teknoloji:air",
+            "label": "Hava çoğaltma teknolojisi"
+          },
+          {
+            "value": "teknoloji:akilli-baslik",
+            "label": "Akıllı başlıklar"
+          },
+          {
+            "value": "teknoloji:asiri-isi",
+            "label": "Aşırı ısı olmadan"
+          },
+          {
+            "value": "teknoloji:flyaway",
+            "label": "Elektriklenmeyi önleme"
+          },
+          {
+            "value": "teknoloji:id",
+            "label": "Kişiye özel bukle programı"
+          },
+          {
+            "value": "teknoloji:iyonizer",
+            "label": "İyonizer"
+          },
+          {
+            "value": "teknoloji:kablosuz",
+            "label": "Kablosuz"
+          },
+          {
+            "value": "teknoloji:kisisel",
+            "label": "Kişiye özel ayarlar"
+          },
+          {
+            "value": "teknoloji:duraklat",
+            "label": "Otomatik duraklatma"
+          },
+          {
+            "value": "teknoloji:sac-derisi",
+            "label": "Saç derisi algılama"
+          },
+          {
+            "value": "teknoloji:uygulama",
+            "label": "Uygulama bağlantısı"
+          }
+        ]
+      }
+    ],
+    "title": "Saç şekillendirme fırçası"
+  }
+]

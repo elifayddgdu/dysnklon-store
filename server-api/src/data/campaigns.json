@@ -1,0 +1,232 @@
+[
+  {
+    "id": "cmp-1",
+    "slug": "supurge-firsatlari",
+    "title": "Süpürge ve ıslak zemin temizleyici fırsatları",
+    "subtitle": "Yıl sonuna özel kupon ve hediyeler",
+    "description": "Kablosuz, robot ve kablolu süpürgelerde sepette geçerli kupon fırsatları.",
+    "icon": "stick",
+    "heroImage": {
+      "src": "/images/banners/hero-supurge.svg",
+      "alt": "Süpürge fırsatları",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "startsAt": "2026-12-01T00:00:00+03:00",
+    "endsAt": "2026-12-31T23:59:00+03:00",
+    "productIds": [
+      "vx-001",
+      "vx-003",
+      "vx-005",
+      "vx-007",
+      "vx-013",
+      "vx-015",
+      "vx-020",
+      "vx-022",
+      "vx-028",
+      "vx-030",
+      "vx-032",
+      "vx-034"
+    ],
+    "discountPercent": 30,
+    "active": true,
+    "bundles": [
+      {
+        "id": "bnd-1",
+        "title": "Cyclon X9 Absolute + Cyclon Sphere Konik",
+        "note": "Birlikte alımlara özel | 31 Aralık 2026 tarihine kadar geçerlidir. Bu kampanya diğer kupon ve hediye kampanyalarıyla birleştirilemez.",
+        "productIds": [
+          "vx-001",
+          "vx-030"
+        ],
+        "bundlePrice": 58319
+      }
+    ]
+  },
+  {
+    "id": "cmp-2",
+    "slug": "sac-bakimi-firsatlari",
+    "title": "Saç bakımı fırsatları",
+    "subtitle": "Hediye çanta ve başlıklarla",
+    "description": "Kurutma, şekillendirme ve düzleştirme makinelerinde yıl sonu fırsatları.",
+    "icon": "dryer",
+    "heroImage": {
+      "src": "/images/banners/hero-sac.svg",
+      "alt": "Saç bakımı fırsatları",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "startsAt": "2026-12-01T00:00:00+03:00",
+    "endsAt": "2026-12-31T23:59:00+03:00",
+    "productIds": [
+      "vx-038",
+      "vx-039",
+      "vx-040",
+      "vx-044",
+      "vx-045",
+      "vx-046",
+      "vx-047",
+      "vx-048",
+      "vx-049",
+      "vx-052",
+      "vx-053",
+      "vx-055"
+    ],
+    "discountPercent": 25,
+    "active": true,
+    "bundles": [
+      {
+        "id": "bnd-2",
+        "title": "Aeris Wrap i.d + Purea Breeze",
+        "note": "Birlikte alımlara özel | 31 Aralık 2026 tarihine kadar geçerlidir. Bu kampanya diğer kupon ve hediye kampanyalarıyla birleştirilemez.",
+        "productIds": [
+          "vx-046",
+          "vx-080"
+        ],
+        "bundlePrice": 23759
+      },
+      {
+        "id": "bnd-3",
+        "title": "Aeris Sonic Neural + Sleek Air",
+        "note": "Birlikte alımlara özel | 31 Aralık 2026 tarihine kadar geçerlidir. Bu kampanya diğer kupon ve hediye kampanyalarıyla birleştirilemez.",
+        "productIds": [
+          "vx-038",
+          "vx-052"
+        ],
+        "bundlePrice": 35999
+      }
+    ]
+  },
+  {
+    "id": "cmp-3",
+    "slug": "hava-kalitesi-firsatlari",
+    "title": "Hava temizleyici fırsatları",
+    "subtitle": "Temiz hava için kupon fırsatları",
+    "description": "Hava temizleyici, ısıtıcı ve nemlendiricilerde yıl sonu fırsatları.",
+    "icon": "purifier",
+    "heroImage": {
+      "src": "/images/banners/hero-hava.svg",
+      "alt": "Hava temizleyici fırsatları",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "startsAt": "2026-12-01T00:00:00+03:00",
+    "endsAt": "2026-12-31T23:59:00+03:00",
+    "productIds": [
+      "vx-067",
+      "vx-072",
+      "vx-073",
+      "vx-074"
+    ],
+    "discountPercent": 20,
+    "active": true,
+    "bundles": [
+      {
+        "id": "bnd-4",
+        "title": "Purea Big Quiet + Purea HEPA H13 Filtre",
+        "note": "Birlikte alımlara özel | 31 Aralık 2026 tarihine kadar geçerlidir. Bu kampanya diğer kupon ve hediye kampanyalarıyla birleştirilemez.",
+        "productIds": [
+          "vx-067",
+          "vx-098"
+        ],
+        "bundlePrice": 40535
+      }
+    ]
+  },
+  {
+    "id": "cmp-4",
+    "slug": "birlikte-al",
+    "title": "Birlikte al fırsatları",
+    "subtitle": "İki makineyi birlikte alın, daha az ödeyin",
+    "description": "Seçili ürün çiftlerinde birlikte alımlara özel paket fiyatları.",
+    "icon": "bundle",
+    "heroImage": {
+      "src": "/images/banners/hero-yil-sonu.svg",
+      "alt": "Birlikte al fırsatları",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "startsAt": "2026-12-01T00:00:00+03:00",
+    "endsAt": "2026-12-31T23:59:00+03:00",
+    "productIds": [
+      "vx-001",
+      "vx-030",
+      "vx-046",
+      "vx-080",
+      "vx-038",
+      "vx-052",
+      "vx-067",
+      "vx-098"
+    ],
+    "discountPercent": 0,
+    "active": true,
+    "bundles": [
+      {
+        "id": "bnd-1",
+        "title": "Cyclon X9 Absolute + Cyclon Sphere Konik",
+        "note": "Birlikte alımlara özel | 31 Aralık 2026 tarihine kadar geçerlidir. Bu kampanya diğer kupon ve hediye kampanyalarıyla birleştirilemez.",
+        "productIds": [
+          "vx-001",
+          "vx-030"
+        ],
+        "bundlePrice": 58319
+      },
+      {
+        "id": "bnd-2",
+        "title": "Aeris Wrap i.d + Purea Breeze",
+        "note": "Birlikte alımlara özel | 31 Aralık 2026 tarihine kadar geçerlidir. Bu kampanya diğer kupon ve hediye kampanyalarıyla birleştirilemez.",
+        "productIds": [
+          "vx-046",
+          "vx-080"
+        ],
+        "bundlePrice": 23759
+      },
+      {
+        "id": "bnd-3",
+        "title": "Aeris Sonic Neural + Sleek Air",
+        "note": "Birlikte alımlara özel | 31 Aralık 2026 tarihine kadar geçerlidir. Bu kampanya diğer kupon ve hediye kampanyalarıyla birleştirilemez.",
+        "productIds": [
+          "vx-038",
+          "vx-052"
+        ],
+        "bundlePrice": 35999
+      },
+      {
+        "id": "bnd-4",
+        "title": "Purea Big Quiet + Purea HEPA H13 Filtre",
+        "note": "Birlikte alımlara özel | 31 Aralık 2026 tarihine kadar geçerlidir. Bu kampanya diğer kupon ve hediye kampanyalarıyla birleştirilemez.",
+        "productIds": [
+          "vx-067",
+          "vx-098"
+        ],
+        "bundlePrice": 40535
+      }
+    ]
+  },
+  {
+    "id": "cmp-5",
+    "slug": "aksesuar-firsatlari",
+    "title": "Aksesuar fırsatları",
+    "subtitle": "Makinenizi tamamlayın",
+    "description": "Başlık, filtre ve bataryalarda seçili fırsatlar.",
+    "icon": "tool",
+    "heroImage": {
+      "src": "/images/banners/hero-supurge.svg",
+      "alt": "Aksesuar fırsatları",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "startsAt": "2026-12-01T00:00:00+03:00",
+    "endsAt": "2026-12-31T23:59:00+03:00",
+    "productIds": [
+      "vx-091",
+      "vx-092",
+      "vx-093",
+      "vx-094",
+      "vx-095",
+      "vx-096",
+      "vx-097",
+      "vx-098",
+      "vx-099",
+      "vx-100"
+    ],
+    "discountPercent": 15,
+    "active": true,
+    "bundles": []
+  }
+]

@@ -1,0 +1,156 @@
+[
+  {
+    "id": "br-cyclon",
+    "name": "Cyclon",
+    "slug": "cyclon",
+    "kind": "brand",
+    "tagline": "Siklon teknolojisiyle güçlü temizlik",
+    "description": "Kablosuz, kablolu ve el süpürgelerinden oluşan Cyclon serisi, emiş gücünü kaybetmeyen siklon sistemine dayanır.",
+    "logo": {
+      "src": "/favicon.svg",
+      "alt": "Cyclon logosu"
+    },
+    "heroImage": {
+      "src": "/images/banners/hero-supurge.svg",
+      "alt": "Cyclon serisi",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    }
+  },
+  {
+    "id": "br-orbit",
+    "name": "Orbit",
+    "slug": "orbit",
+    "kind": "brand",
+    "tagline": "Siz yokken temizleyen robotlar",
+    "description": "Orbit robot süpürgeler evinizi haritalandırır ve engelleri tanır.",
+    "logo": {
+      "src": "/favicon.svg",
+      "alt": "Orbit logosu"
+    },
+    "heroImage": {
+      "src": "/images/banners/hero-supurge.svg",
+      "alt": "Orbit serisi",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    }
+  },
+  {
+    "id": "br-aquaflow",
+    "name": "Aquaflow",
+    "slug": "aquaflow",
+    "kind": "brand",
+    "tagline": "Islak temizlikte yeni nesil",
+    "description": "Aquaflow ıslak zemin temizleyiciler, kendi kendini temizleyen silindirlerle hijyen sağlar.",
+    "logo": {
+      "src": "/favicon.svg",
+      "alt": "Aquaflow logosu"
+    },
+    "heroImage": {
+      "src": "/images/banners/hero-yikama.svg",
+      "alt": "Aquaflow serisi",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    }
+  },
+  {
+    "id": "br-aeris",
+    "name": "Aeris",
+    "slug": "aeris",
+    "kind": "brand",
+    "tagline": "Hava akımıyla saç bakımı",
+    "description": "Aeris kurutma ve şekillendirme ürünleri, aşırı ısı olmadan hava akımıyla çalışır.",
+    "logo": {
+      "src": "/favicon.svg",
+      "alt": "Aeris logosu"
+    },
+    "heroImage": {
+      "src": "/images/banners/hero-sac.svg",
+      "alt": "Aeris serisi",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    }
+  },
+  {
+    "id": "br-sleek",
+    "name": "Sleek",
+    "slug": "sleek",
+    "kind": "brand",
+    "tagline": "Isı yerine hava ile düzleştirme",
+    "description": "Sleek düzleştiriciler, ıslak saçtan başlayarak kuruturken düzleştirir.",
+    "logo": {
+      "src": "/favicon.svg",
+      "alt": "Sleek logosu"
+    },
+    "heroImage": {
+      "src": "/images/banners/hero-sac.svg",
+      "alt": "Sleek serisi",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    }
+  },
+  {
+    "id": "br-purea",
+    "name": "Purea",
+    "slug": "purea",
+    "kind": "brand",
+    "tagline": "Tüm odada temiz hava",
+    "description": "Purea hava temizleyiciler, fanlar, ısıtıcılar ve nemlendiriciler HEPA filtrelerle çalışır.",
+    "logo": {
+      "src": "/favicon.svg",
+      "alt": "Purea logosu"
+    },
+    "heroImage": {
+      "src": "/images/banners/hero-hava.svg",
+      "alt": "Purea serisi",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    }
+  },
+  {
+    "id": "br-lumen",
+    "name": "Lumen",
+    "slug": "lumen",
+    "kind": "brand",
+    "tagline": "Gün ışığını takip eden ışık",
+    "description": "Lumen lambalar, bulunduğunuz yerdeki gün ışığına göre renk sıcaklığını ayarlar.",
+    "logo": {
+      "src": "/favicon.svg",
+      "alt": "Lumen logosu"
+    },
+    "heroImage": {
+      "src": "/images/banners/hero-aydinlatma.svg",
+      "alt": "Lumen serisi",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    }
+  },
+  {
+    "id": "br-dentra",
+    "name": "Dentra",
+    "slug": "dentra",
+    "kind": "brand",
+    "tagline": "Su jetiyle ağız bakımı",
+    "description": "Dentra ağız duşları, diş aralarını su jetiyle nazikçe temizler.",
+    "logo": {
+      "src": "/favicon.svg",
+      "alt": "Dentra logosu"
+    },
+    "heroImage": {
+      "src": "/images/banners/hero-agiz.svg",
+      "alt": "Dentra serisi",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    }
+  },
+  {
+    "id": "br-hediye-koleksiyonu",
+    "name": "Hediye koleksiyonu",
+    "slug": "hediye-koleksiyonu",
+    "kind": "collection",
+    "tagline": "Hep istenilen o hediye.",
+    "description": "Akıllı tasarımı güçlü performansla birleştiren, özenle seçilmiş hediye koleksiyonu.",
+    "logo": {
+      "src": "/favicon.svg",
+      "alt": "Hediye koleksiyonu"
+    },
+    "heroImage": {
+      "src": "/images/banners/hero-hediye.svg",
+      "alt": "Hediye koleksiyonundaki makineler",
+      "credit": "Özgün SVG çizim (DYSNKLON projesi)"
+    },
+    "productTag": "koleksiyon:hediye"
+  }
+]

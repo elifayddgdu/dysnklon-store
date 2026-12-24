@@ -1,0 +1,121 @@
+/*
+ * Tasarım token'ları — değerler REFERENCE-ANALYSIS.md §2–§5'ten alınmıştır.
+ * Bileşenler renk/ölçü için doğrudan hex/px yazmaz; bu değişkenleri kullanır.
+ */
+:root {
+  /* Renkler */
+  --c-black: #000000;
+  --c-mega: #222222;
+  --c-subnav: #3d3d3d;
+  --c-white: #ffffff;
+  --c-bg-soft: #f7f7f7;
+  --c-bg-page: #fafafa;
+  --c-border: #e3e3e3;
+  --c-border-strong: #c8c8c8;
+  --c-text: #333333;
+  --c-text-strong: #1a1a1a;
+  --c-text-muted: #666666;
+  --c-text-on-dark: #ffffff;
+  --c-text-on-dark-muted: #b3b3b3;
+
+  --c-green: #77b82a;
+  --c-green-hover: #66a01f;
+  --c-blue: #0066cc;
+  --c-blue-hover: #0052a3;
+  --c-blue-soft: #ebf3fc;
+  --c-orange: #b85c00;
+  --c-olive: #8a7a00;
+  --c-star: #f5c518;
+  --c-star-empty: #d9d9d9;
+  --c-grey-btn: #ebebeb;
+  --c-grey-btn-hover: #dcdcdc;
+  --c-dark-btn: #333333;
+  --c-danger: #c62828;
+  --c-success: #2e7d32;
+  --c-overlay: rgb(0 0 0 / 0.55);
+  --c-focus: #0066cc;
+
+  /* Tipografi */
+  --font-sans: 'Jost', 'Futura', 'Century Gothic', 'Helvetica Neue', Arial, sans-serif;
+  --fw-light: 300;
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+
+  --fs-display: clamp(2rem, 1.65rem + 1.25vw, 2.5rem);     /* 32 → 40: referans hero başlığı */
+  --fs-h1: clamp(2rem, 1.6rem + 1.2vw, 2.5rem);          /* 32 → 40 */
+  --fs-h2: clamp(1.5rem, 1.25rem + 0.8vw, 2rem);         /* 24 → 32 */
+  --fs-h2-card: clamp(1.375rem, 1.25rem + 0.4vw, 1.625rem);
+  --fs-h3: 1.125rem;      /* 18 */
+  --fs-price-lg: 2rem;    /* 32 */
+  --fs-price: 1.5rem;     /* 24 */
+  --fs-body: 1rem;        /* 16 */
+  --fs-nav: 0.9375rem;    /* 15 */
+  --fs-small: 0.875rem;   /* 14 */
+  --fs-xs: 0.8125rem;     /* 13 */
+  --fs-micro: 0.6875rem;  /* 11 */
+  --lh-tight: 1.2;
+  --lh-normal: 1.5;
+  --lh-relaxed: 1.75;
+
+  /* Düzen */
+  --container-max: 1270px;
+  --container-narrow: 1060px;
+  --container-deals: 1170px;
+  --container-cart: 1082px;
+  --gutter: 24px;
+  --header-util-h: 52px;
+  --header-nav-h: 64px;
+  --header-h: calc(var(--header-util-h) + var(--header-nav-h));
+  --header-h-mobile: 64px;
+  --section-gap: 72px;
+  --section-gap-sm: 48px;
+  --filter-w: 280px;
+  --grid-gap: 28px;
+
+  /* Bileşen ölçüleri */
+  --btn-h: 62px;
+  --btn-h-sm: 44px;
+  --btn-px: 22px;
+  --input-h: 56px;
+  --radius-0: 0;
+  --radius-sm: 2px;
+  --radius-md: 8px;
+  --radius-pill: 999px;
+
+  /* Hareket */
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+  --dur-fast: 150ms;
+  --dur: 250ms;
+  --dur-slow: 400ms;
+
+  /* Katmanlar */
+  --z-header: 100;
+  --z-mega: 110;
+  --z-sticky: 90;
+  --z-drawer: 200;
+  --z-modal: 300;
+  --z-toast: 400;
+}
+
+@media (max-width: 767px) {
+  :root {
+    --gutter: 24px;
+    --section-gap: 48px;
+    --btn-h: 54px;
+  }
+}
+
+@media (max-width: 389px) {
+  :root {
+    --gutter: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur: 0ms;
+    --dur-slow: 0ms;
+  }
+}

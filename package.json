@@ -1,0 +1,25 @@
+{
+  "name": "dysnklon-store",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Web Programlama dönem projesi — referans e-ticaret arayüzünün eğitim amaçlı yeniden oluşturulması",
+  "workspaces": [
+    "app",
+    "server-api"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n api,app -c blue,green \"npm run dev --workspace server-api\" \"npm run dev --workspace app\"",
+    "dev:app": "npm run dev --workspace app",
+    "dev:api": "npm run dev --workspace server-api",
+    "build": "npm run build --workspace server-api && npm run build --workspace app",
+    "typecheck": "npm run typecheck --workspace server-api && npm run typecheck --workspace app",
+    "lint": "npm run lint --workspace app && npm run lint --workspace server-api",
+    "test": "npm run test --workspace server-api && npm run test --workspace app"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.5"
+  }
+}

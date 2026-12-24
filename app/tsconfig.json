@@ -1,0 +1,4 @@
+{
+  // Nuxt tarafından üretilen yapılandırmayı genişletir (strict nuxt.config.ts'te açık).
+  "extends": "./.nuxt/tsconfig.json"
+}

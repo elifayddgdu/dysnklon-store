@@ -1,8 +1,8 @@
 # DYSNKLON — E-Ticaret Arayüz Projesi
 
-Web Programlama dönem projesi. dyson.com.tr'nin **yerleşimi, menü yapısı, kartları, modalları ve etkileşimleri** referans alınarak yapılmış bir mağaza vitrini.
+Web Programlama dönem projesi. dyson.com.tr'nin **yerleşimi, menü yapısı, kartları, modalları ve etkileşimleri** referans alınarak yapılmış bir mağaza vitrini(DYSNKLON).
 
-Projede **Dyson'ın logosu, fotoğrafları, metinleri veya marka varlıkları kullanılmamıştır.** Marka kurgusaldır (DYSNKLON). Ürün ve banner görselleri bir script ile üretilmiş özgün SVG çizimleridir. Yazı tipi açık lisanslı Jost'tur (SIL OFL). **Ödeme simüle edilir:** gerçek bir banka ya da ödeme sağlayıcısı bağlı değildir ve kart bilgisi istenmez, saklanmaz.
+Ürün ve banner görselleri bir script ile üretilmiş özgün SVG çizimleridir. Yazı tipi açık lisanslı Jost'tur (SIL OFL). **Ödeme simüle edilir:** gerçek bir banka ya da ödeme sağlayıcısı bağlı değildir ve kart bilgisi istenmez, saklanmaz.
 
 ---
 
